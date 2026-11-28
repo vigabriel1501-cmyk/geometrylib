@@ -1,0 +1,16 @@
+# Executáveis e binários compilados no Linux
+a.out
+*.out
+*.exe
+main
+teste
+
+# Arquivos objeto e bibliotecas compiladas
+*.o
+*.so
+*.a
+
+# Arquivos temporários de editores (Vim, Neovim, Kate)
+*.swp
+*.swo
+*~
