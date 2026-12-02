@@ -14,3 +14,6 @@ teste
 *.swp
 *.swo
 *~
+
+#arquivo de teste .c
+main.c
