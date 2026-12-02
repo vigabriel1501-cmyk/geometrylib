@@ -44,7 +44,7 @@ double area_retangulo (double base, double altura)
 
 double area_triangulo (double base, double altura)
 {
-    return (base * altura)/2;4
+    return (base * altura)/2;
 }
 
 double area_circulo (double raio)
