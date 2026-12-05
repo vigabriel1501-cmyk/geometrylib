@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <stdlib.h>
 #include <math.h>
 #include "geometrylib.h"
 
@@ -58,3 +59,366 @@ double perimetro_retangulo (double base, double altura)
 {
     return 2*(base + altura);
 }
+
+//vetores
+
+struct element *new_element(double value)
+
+{
+
+	struct element *e = malloc(sizeof(struct element));
+
+
+
+	e->value = value;
+
+	e->next = NULL;
+
+
+
+	return e;
+
+}
+
+
+
+void insert_first(struct vetor *l, struct element *new_element)
+
+{
+
+	new_element->next = l->first;
+
+	l->first = new_element;
+
+	l->n++;
+
+
+
+	return;
+
+}
+
+
+
+void insert_last(struct vetor *l, struct element *new_element)
+
+{
+
+	struct element *aux = l->first;
+
+	if(aux == NULL)
+
+	{
+
+		l->first = new_element;
+
+		l->n++;
+
+		return;
+
+	}
+
+	while(aux->next != NULL)
+
+		aux = aux->next;
+
+	aux->next = new_element;
+
+	new_element->next = NULL;
+
+	l->n++;
+
+	return;
+
+}
+
+
+
+void remove_first(struct vetor *l)
+
+{
+
+	struct element *removido = l->first;
+
+	if(removido == NULL)
+
+		return;
+
+	l->first = removido->next;
+
+	l->n--;
+
+	printf("o elemento de valor '%lf' foi removido com sucesso!\n", removido->value);
+
+	free(removido);
+
+	return;	
+
+}
+
+
+
+void remove_last(struct vetor *l)
+
+{
+
+	struct element *removido = l->first;
+
+	struct element *anterior = NULL;
+
+
+
+	if(removido->next == NULL)
+
+	{
+
+		removido = NULL;
+
+		l->n--;
+
+	}
+
+	while(removido->next != NULL)
+
+	{
+
+		anterior = removido;
+
+		removido = removido->next;
+
+	}
+
+	anterior->next = NULL;
+
+	printf("o elemento de valor '%lf' foi removido com sucesso!\n", removido->value);
+
+	l->n--;
+
+	free(removido);
+
+}
+
+
+
+void remove_by_value(struct vetor *l, double value)
+
+{
+
+	struct element *anterior = NULL;
+
+	struct element *removido = l->first;
+
+	struct element *temp = NULL;
+
+
+
+	if(removido == NULL)
+
+		return;
+
+	if(removido->value == value)
+
+	{
+
+		removido = NULL;
+
+		l->n--;
+
+	}
+
+	while(removido != NULL)
+
+	{
+
+		if (removido->value == value)
+
+		{
+
+			anterior->next = removido->next;
+
+			temp = removido;
+
+			l->n--;
+
+			printf("elemento de valor '%lf' removido com sucesso!\n", removido->value);
+
+			free(temp);
+
+			return;
+
+
+
+		}
+
+		anterior = removido;
+
+		removido = removido->next;
+
+	}
+
+
+
+}
+
+
+
+void remove_by_index(struct vetor *l, int index)
+
+{
+
+	if(index > l->n)
+
+	{
+
+		return;
+
+	}
+
+
+
+	int i = 0;
+
+	struct element *removido = l->first;
+
+	struct element *anterior = NULL;
+
+	struct element *temp = NULL;
+
+
+
+	if(i == index)
+
+	{
+
+		l->first = removido->next;
+
+		temp = removido;
+
+		l->n--;
+
+		printf("elemento de posição '%d' com valor '%lf' foi removido com sucesso!\n", i, removido->value);
+
+		free(temp);
+
+		return;
+
+
+
+	}
+
+	while(i < index)
+
+	{
+
+		anterior = removido;
+
+		removido = removido->next;
+
+		i++;
+
+	}
+
+	anterior->next = removido->next;
+
+	temp = removido;
+
+	printf("elemento de posição '%d' com valor '%lf' foi removido com sucesso!\n", i, removido->value);
+
+	free(temp);	
+
+	l->n--;
+
+	return;
+
+}
+
+
+
+void free_vetor(struct vetor *l)
+
+{
+
+	struct element *atual = l->first;
+
+	struct element *temp = NULL;
+
+
+
+	if(l == NULL)
+
+		return;
+
+
+
+	while(atual != NULL)
+
+	{
+
+		temp = atual->next;
+
+		free(atual);
+
+		atual = temp;
+
+		l->n--;
+
+	}
+
+	l->first = NULL;
+
+	return;
+
+}
+
+void print_vetor(struct vetor *l)
+{
+	struct element *aux;
+	aux = l->first;
+
+	printf("L = {");
+	while(aux != NULL)
+	{
+		printf("%.2lf", aux->value);
+		if(aux->next != NULL)
+			printf(" ");
+		aux = aux->next;
+
+	}
+	printf("}\n");
+}
+
+double norma(struct vetor *v) // norma de um vetor
+{
+	int i = 0;
+	double s = 0.0;
+    struct element *p = v->first;
+	while (i < v->n)
+	{
+
+		s = s + pow(p->value,2);
+        p = p->next;
+		i++;
+	}
+	return sqrt(s);
+}
+
+double prodint(struct vetor *v, struct vetor *u) // produto interno entre vetores 
+{
+	int i = 0;
+	double s = 0.0;
+    struct element *p = v->first;
+    struct element *q = u->first;
+     
+	while (i < v->n)
+	{
+		s = s + p->value * q->value;
+        p = p->next;
+        q = q->next;
+		i++;
+	}
+	return s;
+}
+
+
+
+

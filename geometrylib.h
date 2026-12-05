@@ -15,6 +15,20 @@ typedef struct{
     double y;
 } ponto;
 
+struct element      //structs de lista encadeada para implementar vetores
+{
+	double value;
+	struct element *next;
+};
+
+
+
+struct vetor
+{
+	struct element *first;
+	int n;
+};
+
 
 			/* FUNÇÕES DE NIVEL BÁSICO */
 
@@ -53,7 +67,22 @@ double area_circulo (double raio);
 double perimetro_retangulo (double base, double altura);
 
 
-//Funções focadas em distancia
+//Funções focadas em vetores
+
+struct element *new_element(double value);
+void insert_first(struct vetor *l, struct element *new_element);
+void insert_last(struct vetor *l, struct element *new_element);
+void remove_first(struct vetor *l);
+void remove_last(struct vetor *l);
+void remove_by_value(struct vetor *l, double value);
+void remove_by_index(struct vetor *l, int index);
+void free_list(struct vetor *l);
+void print_vetor(struct vetor *l);
+
+//operações
+
+double norma(struct vetor *v);
+double prodint(struct vetor *v, struct vetor *u); // produto interno entre vetores 
 
 
 #endif
