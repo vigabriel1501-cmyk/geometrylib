@@ -107,9 +107,14 @@ void free_vetor(struct vetor *l);
 void print_vetor(struct vetor *l);
 
 //operações
+//operações utilizando vetoress dinamicos
 
+
+//função que calcula a norma entre dois vetores
 double norma(struct vetor *v);
-double prodint(struct vetor *v, struct vetor *u); // produto interno entre vetores 
+
+// produto interno entre vetores 
+double prodint(struct vetor *v, struct vetor *u); 
 
 
-#endif
+#endif /* GEOMETRYLIB_H */
