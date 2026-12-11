@@ -10,6 +10,9 @@
 
 #define PI 3.14159265358979323846
 
+//estrutura que define o tipo ponto
+//segue a seguinte formatação:
+//ponto p = {a, b};
 typedef struct{
     double x;
     double y;
@@ -30,7 +33,7 @@ struct vetor
 };
 
 
-			/* FUNÇÕES DE NIVEL BÁSICO */
+			/* FUNÇÕES ESSENCIAIS */
 
 //1 ponto 
 //descrição: funções que fazem operações com dados do tipo 'ponto' implementado na biblioteca.
@@ -65,20 +68,42 @@ double area_circulo (double raio);
 
 //calcula o perimetro de um retangulo
 double perimetro_retangulo (double base, double altura);
+
+//calcula o perimetro de um triangulo
 double perimetro_triangulo(ponto p1, ponto p2, ponto p3);
+
+//calcula o perimetro do circulo
 double perimetro_circulo (double raio);
 
 
 //Funções focadas em vetores
+//implementação de vetores dinamicos apartir de lista encadeada
 
+//cria um novo elemento dinamico para o vetor 
 struct element *new_element(double value);
+
+//insere o elemento no inicio 
 void insert_first(struct vetor *l, struct element *new_element);
+
+//insere o elemento ao final do vetor
 void insert_last(struct vetor *l, struct element *new_element);
+
+//remove o primeiro elemento do vetor
 void remove_first(struct vetor *l);
+
+//remove o último elemento do vetor
 void remove_last(struct vetor *l);
+
+//recebe um valor procura ele no vetor, se ele estiver presente, é removido.
 void remove_by_value(struct vetor *l, double value);
+
+//recebe um indice (posição da lista) e remove o elemento referente a posição
 void remove_by_index(struct vetor *l, int index);
+
+//recebe o endereço de um vetor e libera a memória de cada elemento e, consequentemente, o vetor todo
 void free_vetor(struct vetor *l);
+
+//imprime o vetor 
 void print_vetor(struct vetor *l);
 
 //operações
