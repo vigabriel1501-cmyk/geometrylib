@@ -396,6 +396,118 @@ double prodint(struct vetor *v, struct vetor *u) // produto interno entre vetore
 	return s;
 }
 
+//lista encadeada com a estrutura de dados do tipo ponto
 
+struct element_ponto *new_element_ponto(ponto p)
+{
+	struct element_ponto *e = malloc(sizeof(struct element_ponto));
+
+	if(e == NULL)
+		return NULL;
+
+	e->p = p;
+	e->next = NULL;
+
+	return e;
+}
+
+void insert_last_ponto(struct vetor_pontos *l, struct element_ponto *novo)
+{
+	struct element_ponto *aux;
+
+	if(l == NULL || novo == NULL)
+		return;
+
+	aux = l->first;
+
+	if(aux == NULL)
+	{
+		l->first = novo;
+		l->n++;
+		return;
+	}
+
+	while(aux->next != NULL)
+		aux = aux->next;
+
+	aux->next = novo;
+	novo->next = NULL;
+	l->n++;
+
+	return;
+}
+
+void free_vetor_pontos(struct vetor_pontos *l)
+{
+	struct element_ponto *atual;
+	struct element_ponto *temp;
+
+	if(l == NULL)
+		return;
+
+	atual = l->first;
+
+	while(atual != NULL)
+	{
+		temp = atual->next;
+		free(atual);
+		atual = temp;
+		l->n--;
+	}
+	l->first = NULL;
+
+	return;
+}
+
+void print_vetor_pontos(struct vetor_pontos *l)
+{
+	struct element_ponto *aux;
+
+	if(l == NULL)
+		return;
+
+	aux = l->first;
+
+	printf("P = {");
+	while(aux != NULL)
+	{
+		printf("(%.2lf, %.2lf)", aux->p.x, aux->p.y);
+		if(aux->next != NULL)
+			printf(" ");
+		aux = aux->next;
+	}
+	printf("}\n");
+}
+
+double area_poligono_covexo(struct vetor_pontos *l)
+{
+	if(l == NULL || l->first == NULL || l->n < 3)
+		return 0.0;
+	
+	struct element_ponto *atual = l->first;
+	struct element_ponto *proximo = NULL;
+
+	double soma1 = 0.0;
+	double soma2 = 0.0;
+
+	while(atual != NULL)
+	{
+		if(atual->next != NULL)
+		{
+			proximo = atual->next;
+		}
+		else
+		{
+			proximo = l->first;
+		}
+		soma1 = soma1 + atual->p.x * proximo->p.y;
+		soma2 = soma2 + atual->p.y * proximo->p.x;
+		
+		atual = atual->next;
+	}
+
+	return fabs(soma1 - soma2)/2.0;
+
+}
 
 
