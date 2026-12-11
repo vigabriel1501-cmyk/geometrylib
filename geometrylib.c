@@ -60,6 +60,19 @@ double perimetro_retangulo (double base, double altura)
     return 2*(base + altura);
 }
 
+double perimetro_triangulo(ponto p1, ponto p2, ponto p3)
+{
+	return distancia(p1, p2) + distancia(p2, p3) + distancia(p3, p1);
+
+}
+
+double perimetro_circulo (double raio)
+{
+	return 2 * PI * raio;
+}
+
+
+
 //vetores
 
 struct element *new_element(double value)
@@ -159,105 +172,60 @@ void remove_first(struct vetor *l)
 
 
 void remove_last(struct vetor *l)
-
 {
-
-	struct element *removido = l->first;
-
+	struct element *removido;
 	struct element *anterior = NULL;
 
+	if(l == NULL || l->first == NULL)      
+		return;
 
+	removido = l->first;
 
-	if(removido->next == NULL)
-
+	while(removido->next != NULL)          
 	{
-
-		removido = NULL;
-
-		l->n--;
-
-	}
-
-	while(removido->next != NULL)
-
-	{
-
 		anterior = removido;
-
 		removido = removido->next;
-
 	}
 
-	anterior->next = NULL;
+	if(anterior == NULL)                   
+		l->first = NULL;
+	else
+		anterior->next = NULL;
 
 	printf("o elemento de valor '%lf' foi removido com sucesso!\n", removido->value);
-
 	l->n--;
-
 	free(removido);
-
 }
 
 
 
 void remove_by_value(struct vetor *l, double value)
-
 {
-
 	struct element *anterior = NULL;
+	struct element *atual;
 
-	struct element *removido = l->first;
-
-	struct element *temp = NULL;
-
-
-
-	if(removido == NULL)
-
+	if(l == NULL)
 		return;
 
-	if(removido->value == value)
+	atual = l->first;
 
+	while(atual != NULL)
 	{
-
-		removido = NULL;
-
-		l->n--;
-
-	}
-
-	while(removido != NULL)
-
-	{
-
-		if (removido->value == value)
-
+		if(atual->value == value)
 		{
+			if(anterior == NULL)            // era o primeiro nó
+				l->first = atual->next;
+			else
+				anterior->next = atual->next;
 
-			anterior->next = removido->next;
-
-			temp = removido;
-
+			printf("elemento de valor '%lf' removido com sucesso!\n", atual->value);
 			l->n--;
-
-			printf("elemento de valor '%lf' removido com sucesso!\n", removido->value);
-
-			free(temp);
-
+			free(atual);
 			return;
-
-
-
 		}
-
-		anterior = removido;
-
-		removido = removido->next;
-
+		anterior = atual;
+		atual = atual->next;
 	}
-
-
-
 }
 
 
@@ -265,13 +233,15 @@ void remove_by_value(struct vetor *l, double value)
 void remove_by_index(struct vetor *l, int index)
 
 {
+	if(index < 0)
+	{
+		return;
+	}
 
-	if(index > l->n)
+	if(index >= l->n)
 
 	{
-
 		return;
-
 	}
 
 
@@ -338,15 +308,15 @@ void free_vetor(struct vetor *l)
 
 {
 
+
+	if(l == NULL)
+		return;
+
+
 	struct element *atual = l->first;
 
 	struct element *temp = NULL;
 
-
-
-	if(l == NULL)
-
-		return;
 
 
 
@@ -404,6 +374,13 @@ double norma(struct vetor *v) // norma de um vetor
 
 double prodint(struct vetor *v, struct vetor *u) // produto interno entre vetores 
 {
+	if (v == NULL || u == NULL || v->n != u->n)
+	{
+		printf("ERRO: vetores de tamanhos diferentes!\n");
+		return NAN;
+	}
+
+
 	int i = 0;
 	double s = 0.0;
     struct element *p = v->first;

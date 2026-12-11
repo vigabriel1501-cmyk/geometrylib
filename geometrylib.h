@@ -65,6 +65,8 @@ double area_circulo (double raio);
 
 //calcula o perimetro de um retangulo
 double perimetro_retangulo (double base, double altura);
+double perimetro_triangulo(ponto p1, ponto p2, ponto p3);
+double perimetro_circulo (double raio);
 
 
 //Funções focadas em vetores
@@ -76,7 +78,7 @@ void remove_first(struct vetor *l);
 void remove_last(struct vetor *l);
 void remove_by_value(struct vetor *l, double value);
 void remove_by_index(struct vetor *l, int index);
-void free_list(struct vetor *l);
+void free_vetor(struct vetor *l);
 void print_vetor(struct vetor *l);
 
 //operações
