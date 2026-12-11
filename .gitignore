@@ -18,5 +18,7 @@ teste
 #arquivo de teste .c
 main.c
 .vscode/
+docs/
 tarefas.txt
 
+Doxyfile

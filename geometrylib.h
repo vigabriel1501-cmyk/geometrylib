@@ -1,8 +1,9 @@
 
-// geometrylib.h
-// biblioteca criada como projeto da terceira unidade da matéria de programação avançada
-// essa biblioteca tem como objetivo a implementação de funções básicas e essenciais de geometria
-
+/**  @file geometrylib.h
+ * @brief Biblioteca criada como projeto da terceira unidade da matéria de programação avançada
+ * @brief biblioteca tem como objetivo a implementação de funções básicas e essenciais de geometria
+ * @author Victor Gabriel	
+*/
 
 
 #ifndef GEOMETRYLIB_H
@@ -10,38 +11,63 @@
 
 #define PI 3.14159265358979323846
 
-//estrutura que define o tipo ponto
-//segue a seguinte formatação:
-//ponto p = {a, b};
+/**
+ * @brief estrutura que define o tipo ponto 2D em um plano cartesiano
+* segue a seguinte formatação:
+* ponto p = {a, b};
+*/
+
 typedef struct{
-    double x;
-    double y;
+    double x; /**<coredenada do eixo X */
+    double y; /**<cordenada do eixo Y */
 } ponto;
 
-struct element      //structs de lista encadeada para implementar vetores
+
+/**
+ * @brief structs de lista encadeada para implementar vetores vetores dinamicos
+ */
+
+struct element      
 {
-	double value;
-	struct element *next;
+	double value; /**< valor do elemento na lista encadeada */
+	struct element *next; /**<ponteiro que aponta para o proximo elemento */
 };
 
 
+/**
+ * @brief vetor implementado dinamicamente
+ */
 
 struct vetor
 {
-	struct element *first;
-	int n;
+	struct element *first; /*< ponteiro que aponta para o primeiro elemento da lista*/
+	int n; /**< variável do tipo inteiro que diz a quantidade de elementos do vetor */
 };
 
 
-			/* FUNÇÕES ESSENCIAIS */
+			/**  FUNÇÕES ESSENCIAIS */
 
 //1 ponto 
 //descrição: funções que fazem operações com dados do tipo 'ponto' implementado na biblioteca.
 
-//calcula a distância entre dois pontos passados
+/**
+ * @brief Função que calcula a distancia entre dois pontos
+ * @param p1 variável do tipo ponto
+ * @param p2 variável do tipo ponto
+ * 
+ * @return retorna a distancia (do tipo double) entre os dois pontos
+ */
 double distancia (ponto p1, ponto p2);
 
-//calcula o ponto médio entre dois pontos
+/**
+ * @brief calcula o ponto médio entre dois pontos
+ * 
+ * @param p1 variavel do tipo ponto 
+ * @param p2 variavel do tipo ponto
+ * 
+ * @return retorna uma estrutura do tipo ponto que armazena o ponto médio
+ *  
+ */
 ponto ponto_medio (ponto p1, ponto p2);
 
 //2 ângulos 
