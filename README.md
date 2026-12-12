@@ -1,6 +1,7 @@
 # Geometrylib
 
 Biblioteca criada comoo projeto final da diciplina de Programação avançada com o objetivo de implementação de funções de geometria.
+**Documentação completa:** https://vigabriel1501-cmyk.github.io/geometrylib/
 
 ## Como Compilar
 
