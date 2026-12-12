@@ -1,0 +1,255 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Geometrylib: Polígonos</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Geometrylib
+   </div>
+   <div id="projectbrief">Biblioteca de geometria</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Localizar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Funções</a>  </div>
+  <div class="headertitle"><div class="title">Polígonos</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Funções que trabalham com listas encadeadas de pontos.  
+<a href="#details">Mais...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:gae80a3d61f778cfd2bf456fdbeb1cf4b9" id="r_gae80a3d61f778cfd2bf456fdbeb1cf4b9"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structelement__ponto.html">element_ponto</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__poligonos.html#gae80a3d61f778cfd2bf456fdbeb1cf4b9">new_element_ponto</a> (<a class="el" href="structponto.html">ponto</a> p)</td></tr>
+<tr class="memdesc:gae80a3d61f778cfd2bf456fdbeb1cf4b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Aloca dinamicamente um novo nó para uma lista de pontos.  <br /></td></tr>
+<tr class="separator:gae80a3d61f778cfd2bf456fdbeb1cf4b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gae8e690f8567265381b88877987ea0c73" id="r_gae8e690f8567265381b88877987ea0c73"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__poligonos.html#gae8e690f8567265381b88877987ea0c73">insert_last_ponto</a> (struct <a class="el" href="structvetor__pontos.html">vetor_pontos</a> *l, struct <a class="el" href="structelement__ponto.html">element_ponto</a> *novo)</td></tr>
+<tr class="memdesc:gae8e690f8567265381b88877987ea0c73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insere um nó no final de uma lista de pontos.  <br /></td></tr>
+<tr class="separator:gae8e690f8567265381b88877987ea0c73"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaa9b26593feaee07b9849479199e3ee06" id="r_gaa9b26593feaee07b9849479199e3ee06"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__poligonos.html#gaa9b26593feaee07b9849479199e3ee06">free_vetor_pontos</a> (struct <a class="el" href="structvetor__pontos.html">vetor_pontos</a> *l)</td></tr>
+<tr class="memdesc:gaa9b26593feaee07b9849479199e3ee06"><td class="mdescLeft">&#160;</td><td class="mdescRight">Libera toda a memória ocupada por uma lista de pontos.  <br /></td></tr>
+<tr class="separator:gaa9b26593feaee07b9849479199e3ee06"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga6fc77311103ea615b007974ae6e3fdba" id="r_ga6fc77311103ea615b007974ae6e3fdba"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__poligonos.html#ga6fc77311103ea615b007974ae6e3fdba">print_vetor_pontos</a> (struct <a class="el" href="structvetor__pontos.html">vetor_pontos</a> *l)</td></tr>
+<tr class="memdesc:ga6fc77311103ea615b007974ae6e3fdba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imprime na tela os pontos de uma lista.  <br /></td></tr>
+<tr class="separator:ga6fc77311103ea615b007974ae6e3fdba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga7a0f9ca54f6077ef10abdba0b61fa7ee" id="r_ga7a0f9ca54f6077ef10abdba0b61fa7ee"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__poligonos.html#ga7a0f9ca54f6077ef10abdba0b61fa7ee">area_poligono_covexo</a> (struct <a class="el" href="structvetor__pontos.html">vetor_pontos</a> *l)</td></tr>
+<tr class="memdesc:ga7a0f9ca54f6077ef10abdba0b61fa7ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calcula a área de um polígono a partir de uma lista de vértices.  <br /></td></tr>
+<tr class="separator:ga7a0f9ca54f6077ef10abdba0b61fa7ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descrição detalhada</h2>
+<p>Funções que trabalham com listas encadeadas de pontos. </p>
+<h2 class="groupheader">Documentação das funções</h2>
+<a id="ga7a0f9ca54f6077ef10abdba0b61fa7ee" name="ga7a0f9ca54f6077ef10abdba0b61fa7ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7a0f9ca54f6077ef10abdba0b61fa7ee">&#9670;&#160;</a></span>area_poligono_covexo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double area_poligono_covexo </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structvetor__pontos.html">vetor_pontos</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calcula a área de um polígono a partir de uma lista de vértices. </p>
+<p>Usa a fórmula do cadarço (Shoelace / fórmula de Gauss) sobre os pontos da lista, na ordem em que aparecem.</p>
+<dl class="section warning"><dt>Aviso</dt><dd>Os pontos devem estar <b>ordenados</b> (no sentido horário ou anti-horário), formando o contorno do polígono. Com pontos fora de ordem o resultado será incorreto.</dd></dl>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista encadeada de pontos (vértices). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Área do polígono (valor não negativo). </dd></dl>
+
+</div>
+</div>
+<a id="gaa9b26593feaee07b9849479199e3ee06" name="gaa9b26593feaee07b9849479199e3ee06"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa9b26593feaee07b9849479199e3ee06">&#9670;&#160;</a></span>free_vetor_pontos()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void free_vetor_pontos </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structvetor__pontos.html">vetor_pontos</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Libera toda a memória ocupada por uma lista de pontos. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista de pontos. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="gae8e690f8567265381b88877987ea0c73" name="gae8e690f8567265381b88877987ea0c73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae8e690f8567265381b88877987ea0c73">&#9670;&#160;</a></span>insert_last_ponto()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void insert_last_ponto </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structvetor__pontos.html">vetor_pontos</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">struct <a class="el" href="structelement__ponto.html">element_ponto</a> *&#160;</td>
+          <td class="paramname"><em>novo</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Insere um nó no final de uma lista de pontos. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista de pontos. </td></tr>
+    <tr><td class="paramname">novo</td><td>Nó (criado por <a class="el" href="group__poligonos.html#gae80a3d61f778cfd2bf456fdbeb1cf4b9" title="Aloca dinamicamente um novo nó para uma lista de pontos.">new_element_ponto()</a>) que será inserido. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="gae80a3d61f778cfd2bf456fdbeb1cf4b9" name="gae80a3d61f778cfd2bf456fdbeb1cf4b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae80a3d61f778cfd2bf456fdbeb1cf4b9">&#9670;&#160;</a></span>new_element_ponto()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">struct <a class="el" href="structelement__ponto.html">element_ponto</a> * new_element_ponto </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structponto.html">ponto</a>&#160;</td>
+          <td class="paramname"><em>p</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Aloca dinamicamente um novo nó para uma lista de pontos. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p</td><td>Ponto que será guardado no nó. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Ponteiro para o novo nó, com <code>next</code> igual a NULL. </dd></dl>
+<dl class="section note"><dt>Nota</dt><dd>O nó deve ser inserido com <a class="el" href="group__poligonos.html#gae8e690f8567265381b88877987ea0c73" title="Insere um nó no final de uma lista de pontos.">insert_last_ponto()</a> e liberado depois com <a class="el" href="group__poligonos.html#gaa9b26593feaee07b9849479199e3ee06" title="Libera toda a memória ocupada por uma lista de pontos.">free_vetor_pontos()</a>. </dd></dl>
+
+</div>
+</div>
+<a id="ga6fc77311103ea615b007974ae6e3fdba" name="ga6fc77311103ea615b007974ae6e3fdba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6fc77311103ea615b007974ae6e3fdba">&#9670;&#160;</a></span>print_vetor_pontos()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void print_vetor_pontos </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structvetor__pontos.html">vetor_pontos</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Imprime na tela os pontos de uma lista. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista de pontos. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

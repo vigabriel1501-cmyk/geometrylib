@@ -1,0 +1,8 @@
+<map id="vetor_pontos" name="vetor_pontos">
+<area shape="rect" id="Node000001" title="Lista encadeada de pontos (vértices de um polígono, por exemplo)." alt="" coords="10,181,107,207"/>
+<area shape="rect" id="Node000002" href="$structelement__ponto.html" title="Nó de uma lista encadeada de pontos." alt="" coords="5,93,112,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="61,133,61,181,56,181,56,133"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="127,97,139,106,130,114,113,117,112,111,128,109,133,106,124,102"/>
+<area shape="rect" id="Node000003" href="$structponto.html" title="Ponto 2D em um plano cartesiano." alt="" coords="31,5,86,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="61,45,61,93,56,93,56,45"/>
+</map>

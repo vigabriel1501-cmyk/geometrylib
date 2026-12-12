@@ -1,0 +1,150 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Geometrylib: Geometrylib</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Geometrylib
+   </div>
+   <div id="projectbrief">Biblioteca de geometria</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Localizar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Geometrylib </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md_README"></a> Biblioteca criada comoo projeto final da diciplina de Programação avançada com o objetivo de implementação de funções de geometria.</p>
+<h1><a class="anchor" id="autotoc_md1"></a>
+Como Compilar</h1>
+<p>inclua o cabeçalho '<a class="el" href="geometrylib_8h.html" title="Biblioteca de geometria em C.">geometrylib.h</a>' no seu código e compile linkando a biblioteca 'math.h' com o -lm.</p>
+<h2><a class="anchor" id="autotoc_md2"></a>
+Disposição geral e Funções da biblioteca:</h2>
+<h2><a class="anchor" id="autotoc_md3"></a>
+Estruturas:</h2>
+<ul>
+<li>estrutura ponto: implementa o par ordenado de um plano cartesiano 2D</li>
+<li>estrutura element: implementa um elemento dinamicamente alocado que faz parte de uma lista encadeada</li>
+<li>estrutura vetor: implementa um tipo de vetor dinamico</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md4"></a>
+Pontos</h2>
+<ul>
+<li>função distancia: calcula a distância entre dois pontos</li>
+<li>função ponto_medio: calcula o ponto médio entre dois pontos</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md5"></a>
+Ângulos</h2>
+<ul>
+<li>função graus_para_rad: converte um ângulo de graus para radianos</li>
+<li>função rad_para_graus: converte um ângulo de radianos para graus</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md6"></a>
+Áreas</h2>
+<ul>
+<li>função area_retangulo: calcula a área de um retângulo a partir da base e da altura</li>
+<li>função area_triangulo: calcula a área de um triângulo a partir da base e da altura</li>
+<li>função area_circulo: calcula a área de um círculo a partir do raio</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md7"></a>
+Perímetros</h2>
+<ul>
+<li>função perimetro_retangulo: calcula o perímetro de um retângulo</li>
+<li>função perimetro_triangulo: calcula o perímetro de um triângulo a partir dos três vértices</li>
+<li>função perimetro_circulo: calcula o perímetro de um círculo a partir do raio</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md8"></a>
+Vetores dinâmicos</h2>
+<ul>
+<li>função new_element: aloca dinamicamente um novo nó para um vetor dinâmico</li>
+<li>função insert_first: insere um elemento no início de um vetor dinâmico</li>
+<li>função insert_last: insere um elemento no final de um vetor dinâmico</li>
+<li>função remove_first: remove o primeiro elemento de um vetor dinâmico</li>
+<li>função remove_last: remove o último elemento de um vetor dinâmico</li>
+<li>função remove_by_value: remove o primeiro elemento que possui o valor informado</li>
+<li>função remove_by_index: remove o elemento de uma determinada posição</li>
+<li>função free_vetor: libera a memória ocupada por um vetor dinâmico</li>
+<li>função print_vetor: imprime os elementos de um vetor dinâmico</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md9"></a>
+Operações com vetores</h2>
+<ul>
+<li>função norma: calcula a norma (módulo) de um vetor</li>
+<li>função prodint: calcula o produto interno entre dois vetores (retorna NAN se forem inválidos)</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md10"></a>
+Polígonos</h2>
+<ul>
+<li>função new_element_ponto: aloca dinamicamente um novo nó para uma lista de pontos</li>
+<li>função insert_last_ponto: insere um ponto no final de uma lista de pontos</li>
+<li>função free_vetor_pontos: libera a memória ocupada por uma lista de pontos</li>
+<li>função print_vetor_pontos: imprime os pontos de uma lista</li>
+<li>função area_poligono_covexo: calcula a área de um polígono a partir de uma lista de pontos ordenados </li>
+</ul>
+</div></div><!-- PageDoc -->
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

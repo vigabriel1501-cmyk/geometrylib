@@ -1,0 +1,91 @@
+\indexentry{Geometrylib@{Geometrylib}|hyperpage}{1}
+\indexentry{Estruturas de dados@{Estruturas de dados}|hyperpage}{9}
+\indexentry{Pontos@{Pontos}|hyperpage}{9}
+\indexentry{Pontos@{Pontos}!distancia@{distancia}|hyperpage}{10}
+\indexentry{distancia@{distancia}!Pontos@{Pontos}|hyperpage}{10}
+\indexentry{Pontos@{Pontos}!ponto\_medio@{ponto\_medio}|hyperpage}{10}
+\indexentry{ponto\_medio@{ponto\_medio}!Pontos@{Pontos}|hyperpage}{10}
+\indexentry{Ângulos@{Ângulos}|hyperpage}{10}
+\indexentry{Ângulos@{Ângulos}!graus\_para\_rad@{graus\_para\_rad}|hyperpage}{11}
+\indexentry{graus\_para\_rad@{graus\_para\_rad}!Ângulos@{Ângulos}|hyperpage}{11}
+\indexentry{Ângulos@{Ângulos}!rad\_para\_graus@{rad\_para\_graus}|hyperpage}{11}
+\indexentry{rad\_para\_graus@{rad\_para\_graus}!Ângulos@{Ângulos}|hyperpage}{11}
+\indexentry{Áreas@{Áreas}|hyperpage}{11}
+\indexentry{Áreas@{Áreas}!area\_circulo@{area\_circulo}|hyperpage}{12}
+\indexentry{area\_circulo@{area\_circulo}!Áreas@{Áreas}|hyperpage}{12}
+\indexentry{Áreas@{Áreas}!area\_retangulo@{area\_retangulo}|hyperpage}{12}
+\indexentry{area\_retangulo@{area\_retangulo}!Áreas@{Áreas}|hyperpage}{12}
+\indexentry{Áreas@{Áreas}!area\_triangulo@{area\_triangulo}|hyperpage}{12}
+\indexentry{area\_triangulo@{area\_triangulo}!Áreas@{Áreas}|hyperpage}{12}
+\indexentry{Perímetros@{Perímetros}|hyperpage}{13}
+\indexentry{Perímetros@{Perímetros}!perimetro\_circulo@{perimetro\_circulo}|hyperpage}{13}
+\indexentry{perimetro\_circulo@{perimetro\_circulo}!Perímetros@{Perímetros}|hyperpage}{13}
+\indexentry{Perímetros@{Perímetros}!perimetro\_retangulo@{perimetro\_retangulo}|hyperpage}{14}
+\indexentry{perimetro\_retangulo@{perimetro\_retangulo}!Perímetros@{Perímetros}|hyperpage}{14}
+\indexentry{Perímetros@{Perímetros}!perimetro\_triangulo@{perimetro\_triangulo}|hyperpage}{14}
+\indexentry{perimetro\_triangulo@{perimetro\_triangulo}!Perímetros@{Perímetros}|hyperpage}{14}
+\indexentry{Vetores dinâmicos@{Vetores dinâmicos}|hyperpage}{14}
+\indexentry{Vetores dinâmicos@{Vetores dinâmicos}!free\_vetor@{free\_vetor}|hyperpage}{15}
+\indexentry{free\_vetor@{free\_vetor}!Vetores dinâmicos@{Vetores dinâmicos}|hyperpage}{15}
+\indexentry{Vetores dinâmicos@{Vetores dinâmicos}!insert\_first@{insert\_first}|hyperpage}{15}
+\indexentry{insert\_first@{insert\_first}!Vetores dinâmicos@{Vetores dinâmicos}|hyperpage}{15}
+\indexentry{Vetores dinâmicos@{Vetores dinâmicos}!insert\_last@{insert\_last}|hyperpage}{16}
+\indexentry{insert\_last@{insert\_last}!Vetores dinâmicos@{Vetores dinâmicos}|hyperpage}{16}
+\indexentry{Vetores dinâmicos@{Vetores dinâmicos}!new\_element@{new\_element}|hyperpage}{16}
+\indexentry{new\_element@{new\_element}!Vetores dinâmicos@{Vetores dinâmicos}|hyperpage}{16}
+\indexentry{Vetores dinâmicos@{Vetores dinâmicos}!print\_vetor@{print\_vetor}|hyperpage}{16}
+\indexentry{print\_vetor@{print\_vetor}!Vetores dinâmicos@{Vetores dinâmicos}|hyperpage}{16}
+\indexentry{Vetores dinâmicos@{Vetores dinâmicos}!remove\_by\_index@{remove\_by\_index}|hyperpage}{17}
+\indexentry{remove\_by\_index@{remove\_by\_index}!Vetores dinâmicos@{Vetores dinâmicos}|hyperpage}{17}
+\indexentry{Vetores dinâmicos@{Vetores dinâmicos}!remove\_by\_value@{remove\_by\_value}|hyperpage}{17}
+\indexentry{remove\_by\_value@{remove\_by\_value}!Vetores dinâmicos@{Vetores dinâmicos}|hyperpage}{17}
+\indexentry{Vetores dinâmicos@{Vetores dinâmicos}!remove\_first@{remove\_first}|hyperpage}{17}
+\indexentry{remove\_first@{remove\_first}!Vetores dinâmicos@{Vetores dinâmicos}|hyperpage}{17}
+\indexentry{Vetores dinâmicos@{Vetores dinâmicos}!remove\_last@{remove\_last}|hyperpage}{17}
+\indexentry{remove\_last@{remove\_last}!Vetores dinâmicos@{Vetores dinâmicos}|hyperpage}{17}
+\indexentry{Operações com vetores@{Operações com vetores}|hyperpage}{18}
+\indexentry{Operações com vetores@{Operações com vetores}!norma@{norma}|hyperpage}{18}
+\indexentry{norma@{norma}!Operações com vetores@{Operações com vetores}|hyperpage}{18}
+\indexentry{Operações com vetores@{Operações com vetores}!prodint@{prodint}|hyperpage}{18}
+\indexentry{prodint@{prodint}!Operações com vetores@{Operações com vetores}|hyperpage}{18}
+\indexentry{Polígonos@{Polígonos}|hyperpage}{19}
+\indexentry{Polígonos@{Polígonos}!area\_poligono\_covexo@{area\_poligono\_covexo}|hyperpage}{19}
+\indexentry{area\_poligono\_covexo@{area\_poligono\_covexo}!Polígonos@{Polígonos}|hyperpage}{19}
+\indexentry{Polígonos@{Polígonos}!free\_vetor\_pontos@{free\_vetor\_pontos}|hyperpage}{20}
+\indexentry{free\_vetor\_pontos@{free\_vetor\_pontos}!Polígonos@{Polígonos}|hyperpage}{20}
+\indexentry{Polígonos@{Polígonos}!insert\_last\_ponto@{insert\_last\_ponto}|hyperpage}{20}
+\indexentry{insert\_last\_ponto@{insert\_last\_ponto}!Polígonos@{Polígonos}|hyperpage}{20}
+\indexentry{Polígonos@{Polígonos}!new\_element\_ponto@{new\_element\_ponto}|hyperpage}{20}
+\indexentry{new\_element\_ponto@{new\_element\_ponto}!Polígonos@{Polígonos}|hyperpage}{20}
+\indexentry{Polígonos@{Polígonos}!print\_vetor\_pontos@{print\_vetor\_pontos}|hyperpage}{21}
+\indexentry{print\_vetor\_pontos@{print\_vetor\_pontos}!Polígonos@{Polígonos}|hyperpage}{21}
+\indexentry{element@{element}|hyperpage}{23}
+\indexentry{element@{element}!next@{next}|hyperpage}{23}
+\indexentry{next@{next}!element@{element}|hyperpage}{23}
+\indexentry{element@{element}!value@{value}|hyperpage}{23}
+\indexentry{value@{value}!element@{element}|hyperpage}{23}
+\indexentry{element\_ponto@{element\_ponto}|hyperpage}{24}
+\indexentry{element\_ponto@{element\_ponto}!next@{next}|hyperpage}{24}
+\indexentry{next@{next}!element\_ponto@{element\_ponto}|hyperpage}{24}
+\indexentry{element\_ponto@{element\_ponto}!p@{p}|hyperpage}{24}
+\indexentry{p@{p}!element\_ponto@{element\_ponto}|hyperpage}{24}
+\indexentry{ponto@{ponto}|hyperpage}{25}
+\indexentry{ponto@{ponto}!x@{x}|hyperpage}{25}
+\indexentry{x@{x}!ponto@{ponto}|hyperpage}{25}
+\indexentry{ponto@{ponto}!y@{y}|hyperpage}{25}
+\indexentry{y@{y}!ponto@{ponto}|hyperpage}{25}
+\indexentry{vetor@{vetor}|hyperpage}{26}
+\indexentry{vetor@{vetor}!first@{first}|hyperpage}{26}
+\indexentry{first@{first}!vetor@{vetor}|hyperpage}{26}
+\indexentry{vetor@{vetor}!n@{n}|hyperpage}{26}
+\indexentry{n@{n}!vetor@{vetor}|hyperpage}{26}
+\indexentry{vetor\_pontos@{vetor\_pontos}|hyperpage}{27}
+\indexentry{vetor\_pontos@{vetor\_pontos}!first@{first}|hyperpage}{27}
+\indexentry{first@{first}!vetor\_pontos@{vetor\_pontos}|hyperpage}{27}
+\indexentry{vetor\_pontos@{vetor\_pontos}!n@{n}|hyperpage}{27}
+\indexentry{n@{n}!vetor\_pontos@{vetor\_pontos}|hyperpage}{27}
+\indexentry{geometrylib.c@{geometrylib.c}|hyperpage}{29}
+\indexentry{geometrylib.h@{geometrylib.h}|hyperpage}{30}
+\indexentry{geometrylib.h@{geometrylib.h}!PI@{PI}|hyperpage}{33}
+\indexentry{PI@{PI}!geometrylib.h@{geometrylib.h}|hyperpage}{33}
+\indexentry{README.md@{README.md}|hyperpage}{34}

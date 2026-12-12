@@ -1,0 +1,6 @@
+<map id="element_ponto" name="element_ponto">
+<area shape="rect" id="Node000001" title="Nó de uma lista encadeada de pontos." alt="" coords="5,93,112,119"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="127,97,139,106,130,114,113,117,112,111,128,109,133,106,124,102"/>
+<area shape="rect" id="Node000002" href="$structponto.html" title="Ponto 2D em um plano cartesiano." alt="" coords="31,5,86,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="61,45,61,93,56,93,56,45"/>
+</map>

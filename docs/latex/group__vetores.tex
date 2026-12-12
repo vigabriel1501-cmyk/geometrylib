@@ -1,0 +1,188 @@
+\doxysection{Vetores dinâmicos}
+\hypertarget{group__vetores}{}\label{group__vetores}\index{Vetores dinâmicos@{Vetores dinâmicos}}
+
+
+Vetores de {\ttfamily double} implementados com lista encadeada.  
+
+
+\doxysubsubsection*{Funções}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{group__vetores_ga0dc06d904c0ea34e5a00fd5261534272}{new\+\_\+element}} (double value)
+\begin{DoxyCompactList}\small\item\em Aloca dinamicamente um novo nó para um vetor dinâmico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga4ea71e3b561c5420f359ac44053f58e7}{insert\+\_\+first}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l, struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{group__vetores_ga0dc06d904c0ea34e5a00fd5261534272}{new\+\_\+element}})
+\begin{DoxyCompactList}\small\item\em Insere um elemento no início de um vetor dinâmico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga83a8baef89f4c53da2177aa4292340ef}{insert\+\_\+last}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l, struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{group__vetores_ga0dc06d904c0ea34e5a00fd5261534272}{new\+\_\+element}})
+\begin{DoxyCompactList}\small\item\em Insere um elemento no final de um vetor dinâmico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga846956be6c15bae062c7f5ef88d596c4}{remove\+\_\+first}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Remove o primeiro elemento de um vetor dinâmico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_gaf916612f39775a8d95015f99a43fdd9b}{remove\+\_\+last}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Remove o último elemento de um vetor dinâmico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga32f897fca53d388cb80114f74d5b77b6}{remove\+\_\+by\+\_\+value}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l, double value)
+\begin{DoxyCompactList}\small\item\em Remove o primeiro elemento que possui o valor informado. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga6d7516027477ae46b2dc30e58695590a}{remove\+\_\+by\+\_\+index}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l, int index)
+\begin{DoxyCompactList}\small\item\em Remove o elemento que está em uma determinada posição. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga1b9927746fa5be2ece33ae7e3cb27031}{free\+\_\+vetor}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Libera toda a memória ocupada por um vetor dinâmico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga197c8fa1db148ef0c050fb91cba35add}{print\+\_\+vetor}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Imprime na tela os elementos de um vetor dinâmico. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrição detalhada}
+Vetores de {\ttfamily double} implementados com lista encadeada. 
+
+
+
+\doxysubsection{Documentação das funções}
+\Hypertarget{group__vetores_ga1b9927746fa5be2ece33ae7e3cb27031}\label{group__vetores_ga1b9927746fa5be2ece33ae7e3cb27031} 
+\index{Vetores dinâmicos@{Vetores dinâmicos}!free\_vetor@{free\_vetor}}
+\index{free\_vetor@{free\_vetor}!Vetores dinâmicos@{Vetores dinâmicos}}
+\doxysubsubsection{\texorpdfstring{free\_vetor()}{free\_vetor()}}
+{\footnotesize\ttfamily void free\+\_\+vetor (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+Libera toda a memória ocupada por um vetor dinâmico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em l} & Ponteiro para o vetor. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__vetores_ga4ea71e3b561c5420f359ac44053f58e7}\label{group__vetores_ga4ea71e3b561c5420f359ac44053f58e7} 
+\index{Vetores dinâmicos@{Vetores dinâmicos}!insert\_first@{insert\_first}}
+\index{insert\_first@{insert\_first}!Vetores dinâmicos@{Vetores dinâmicos}}
+\doxysubsubsection{\texorpdfstring{insert\_first()}{insert\_first()}}
+{\footnotesize\ttfamily void insert\+\_\+first (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l,  }\item[{struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}}]{new\+\_\+element }\end{DoxyParamCaption})}
+
+
+
+Insere um elemento no início de um vetor dinâmico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em l} & Ponteiro para o vetor. \\
+\hline
+{\em new\+\_\+element} & Nó (criado por \doxylink{group__vetores_ga0dc06d904c0ea34e5a00fd5261534272}{new\+\_\+element()}) que será inserido. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__vetores_ga83a8baef89f4c53da2177aa4292340ef}\label{group__vetores_ga83a8baef89f4c53da2177aa4292340ef} 
+\index{Vetores dinâmicos@{Vetores dinâmicos}!insert\_last@{insert\_last}}
+\index{insert\_last@{insert\_last}!Vetores dinâmicos@{Vetores dinâmicos}}
+\doxysubsubsection{\texorpdfstring{insert\_last()}{insert\_last()}}
+{\footnotesize\ttfamily void insert\+\_\+last (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l,  }\item[{struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}}]{new\+\_\+element }\end{DoxyParamCaption})}
+
+
+
+Insere um elemento no final de um vetor dinâmico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em l} & Ponteiro para o vetor. \\
+\hline
+{\em new\+\_\+element} & Nó (criado por \doxylink{group__vetores_ga0dc06d904c0ea34e5a00fd5261534272}{new\+\_\+element()}) que será inserido. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__vetores_ga0dc06d904c0ea34e5a00fd5261534272}\label{group__vetores_ga0dc06d904c0ea34e5a00fd5261534272} 
+\index{Vetores dinâmicos@{Vetores dinâmicos}!new\_element@{new\_element}}
+\index{new\_element@{new\_element}!Vetores dinâmicos@{Vetores dinâmicos}}
+\doxysubsubsection{\texorpdfstring{new\_element()}{new\_element()}}
+{\footnotesize\ttfamily struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*} new\+\_\+element (\begin{DoxyParamCaption}\item[{double}]{value }\end{DoxyParamCaption})}
+
+
+
+Aloca dinamicamente um novo nó para um vetor dinâmico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em value} & Valor que será guardado no nó. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Ponteiro para o novo nó, com {\ttfamily next} igual a NULL. 
+\end{DoxyReturn}
+\begin{DoxyNote}{Nota}
+O nó deve ser inserido em um vetor (\doxylink{group__vetores_ga4ea71e3b561c5420f359ac44053f58e7}{insert\+\_\+first()} ou \doxylink{group__vetores_ga83a8baef89f4c53da2177aa4292340ef}{insert\+\_\+last()}) e liberado depois com \doxylink{group__vetores_ga1b9927746fa5be2ece33ae7e3cb27031}{free\+\_\+vetor()}. 
+\end{DoxyNote}
+\Hypertarget{group__vetores_ga197c8fa1db148ef0c050fb91cba35add}\label{group__vetores_ga197c8fa1db148ef0c050fb91cba35add} 
+\index{Vetores dinâmicos@{Vetores dinâmicos}!print\_vetor@{print\_vetor}}
+\index{print\_vetor@{print\_vetor}!Vetores dinâmicos@{Vetores dinâmicos}}
+\doxysubsubsection{\texorpdfstring{print\_vetor()}{print\_vetor()}}
+{\footnotesize\ttfamily void print\+\_\+vetor (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+Imprime na tela os elementos de um vetor dinâmico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em l} & Ponteiro para o vetor. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__vetores_ga6d7516027477ae46b2dc30e58695590a}\label{group__vetores_ga6d7516027477ae46b2dc30e58695590a} 
+\index{Vetores dinâmicos@{Vetores dinâmicos}!remove\_by\_index@{remove\_by\_index}}
+\index{remove\_by\_index@{remove\_by\_index}!Vetores dinâmicos@{Vetores dinâmicos}}
+\doxysubsubsection{\texorpdfstring{remove\_by\_index()}{remove\_by\_index()}}
+{\footnotesize\ttfamily void remove\+\_\+by\+\_\+index (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l,  }\item[{int}]{index }\end{DoxyParamCaption})}
+
+
+
+Remove o elemento que está em uma determinada posição. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em l} & Ponteiro para o vetor. \\
+\hline
+{\em index} & Posição do elemento (começa em 0). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyNote}{Nota}
+Se {\ttfamily index} for menor que 0 ou maior ou igual a {\ttfamily l-\/\texorpdfstring{$>$}{>}n}, nada é removido. 
+\end{DoxyNote}
+\Hypertarget{group__vetores_ga32f897fca53d388cb80114f74d5b77b6}\label{group__vetores_ga32f897fca53d388cb80114f74d5b77b6} 
+\index{Vetores dinâmicos@{Vetores dinâmicos}!remove\_by\_value@{remove\_by\_value}}
+\index{remove\_by\_value@{remove\_by\_value}!Vetores dinâmicos@{Vetores dinâmicos}}
+\doxysubsubsection{\texorpdfstring{remove\_by\_value()}{remove\_by\_value()}}
+{\footnotesize\ttfamily void remove\+\_\+by\+\_\+value (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l,  }\item[{double}]{value }\end{DoxyParamCaption})}
+
+
+
+Remove o primeiro elemento que possui o valor informado. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em l} & Ponteiro para o vetor. \\
+\hline
+{\em value} & Valor numérico a ser procurado e removido. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__vetores_ga846956be6c15bae062c7f5ef88d596c4}\label{group__vetores_ga846956be6c15bae062c7f5ef88d596c4} 
+\index{Vetores dinâmicos@{Vetores dinâmicos}!remove\_first@{remove\_first}}
+\index{remove\_first@{remove\_first}!Vetores dinâmicos@{Vetores dinâmicos}}
+\doxysubsubsection{\texorpdfstring{remove\_first()}{remove\_first()}}
+{\footnotesize\ttfamily void remove\+\_\+first (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+Remove o primeiro elemento de um vetor dinâmico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em l} & Ponteiro para o vetor. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__vetores_gaf916612f39775a8d95015f99a43fdd9b}\label{group__vetores_gaf916612f39775a8d95015f99a43fdd9b} 
+\index{Vetores dinâmicos@{Vetores dinâmicos}!remove\_last@{remove\_last}}
+\index{remove\_last@{remove\_last}!Vetores dinâmicos@{Vetores dinâmicos}}
+\doxysubsubsection{\texorpdfstring{remove\_last()}{remove\_last()}}
+{\footnotesize\ttfamily void remove\+\_\+last (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+Remove o último elemento de um vetor dinâmico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em l} & Ponteiro para o vetor. \\
+\hline
+\end{DoxyParams}

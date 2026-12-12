@@ -1,0 +1,87 @@
+\doxysection{Perímetros}
+\hypertarget{group__perimetros}{}\label{group__perimetros}\index{Perímetros@{Perímetros}}
+
+
+Cálculo de perímetros de figuras planas simples.  
+
+
+\doxysubsubsection*{Funções}
+\begin{DoxyCompactItemize}
+\item 
+double \mbox{\hyperlink{group__perimetros_ga83e385691fc77feadc761f9047cd2d9f}{perimetro\+\_\+retangulo}} (double base, double altura)
+\begin{DoxyCompactList}\small\item\em Calcula o perímetro de um retângulo. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__perimetros_gac0cf878ff69f65ed8ff9fd1efe1b716c}{perimetro\+\_\+triangulo}} (\mbox{\hyperlink{structponto}{ponto}} p1, \mbox{\hyperlink{structponto}{ponto}} p2, \mbox{\hyperlink{structponto}{ponto}} p3)
+\begin{DoxyCompactList}\small\item\em Calcula o perímetro de um triângulo a partir dos vértices. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__perimetros_ga15949d3fba2683ed8f625ae5d8ed2669}{perimetro\+\_\+circulo}} (double raio)
+\begin{DoxyCompactList}\small\item\em Calcula o perímetro (comprimento) de um círculo. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrição detalhada}
+Cálculo de perímetros de figuras planas simples. 
+
+
+
+\doxysubsection{Documentação das funções}
+\Hypertarget{group__perimetros_ga15949d3fba2683ed8f625ae5d8ed2669}\label{group__perimetros_ga15949d3fba2683ed8f625ae5d8ed2669} 
+\index{Perímetros@{Perímetros}!perimetro\_circulo@{perimetro\_circulo}}
+\index{perimetro\_circulo@{perimetro\_circulo}!Perímetros@{Perímetros}}
+\doxysubsubsection{\texorpdfstring{perimetro\_circulo()}{perimetro\_circulo()}}
+{\footnotesize\ttfamily double perimetro\+\_\+circulo (\begin{DoxyParamCaption}\item[{double}]{raio }\end{DoxyParamCaption})}
+
+
+
+Calcula o perímetro (comprimento) de um círculo. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em raio} & Raio do círculo. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Perímetro do círculo ({\ttfamily 2 \texorpdfstring{$\ast$}{*} PI \texorpdfstring{$\ast$}{*} raio}). 
+\end{DoxyReturn}
+\Hypertarget{group__perimetros_ga83e385691fc77feadc761f9047cd2d9f}\label{group__perimetros_ga83e385691fc77feadc761f9047cd2d9f} 
+\index{Perímetros@{Perímetros}!perimetro\_retangulo@{perimetro\_retangulo}}
+\index{perimetro\_retangulo@{perimetro\_retangulo}!Perímetros@{Perímetros}}
+\doxysubsubsection{\texorpdfstring{perimetro\_retangulo()}{perimetro\_retangulo()}}
+{\footnotesize\ttfamily double perimetro\+\_\+retangulo (\begin{DoxyParamCaption}\item[{double}]{base,  }\item[{double}]{altura }\end{DoxyParamCaption})}
+
+
+
+Calcula o perímetro de um retângulo. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em base} & Base do retângulo. \\
+\hline
+{\em altura} & Altura do retângulo. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Perímetro do retângulo ({\ttfamily 2 \texorpdfstring{$\ast$}{*} (base + altura)}). 
+\end{DoxyReturn}
+\Hypertarget{group__perimetros_gac0cf878ff69f65ed8ff9fd1efe1b716c}\label{group__perimetros_gac0cf878ff69f65ed8ff9fd1efe1b716c} 
+\index{Perímetros@{Perímetros}!perimetro\_triangulo@{perimetro\_triangulo}}
+\index{perimetro\_triangulo@{perimetro\_triangulo}!Perímetros@{Perímetros}}
+\doxysubsubsection{\texorpdfstring{perimetro\_triangulo()}{perimetro\_triangulo()}}
+{\footnotesize\ttfamily double perimetro\+\_\+triangulo (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structponto}{ponto}}}]{p1,  }\item[{\mbox{\hyperlink{structponto}{ponto}}}]{p2,  }\item[{\mbox{\hyperlink{structponto}{ponto}}}]{p3 }\end{DoxyParamCaption})}
+
+
+
+Calcula o perímetro de um triângulo a partir dos vértices. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em p1} & Primeiro vértice. \\
+\hline
+{\em p2} & Segundo vértice. \\
+\hline
+{\em p3} & Terceiro vértice. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Soma dos comprimentos dos três lados. 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{Veja também}
+\doxylink{group__pontos_ga823b5f09570ebcb3b3502b39fdff01d7}{distancia()} 
+\end{DoxySeeAlso}

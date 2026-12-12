@@ -1,0 +1,65 @@
+\doxysection{Operações com vetores}
+\hypertarget{group__operacoes}{}\label{group__operacoes}\index{Operações com vetores@{Operações com vetores}}
+
+
+Operações matemáticas sobre vetores dinâmicos.  
+
+
+\doxysubsubsection*{Funções}
+\begin{DoxyCompactItemize}
+\item 
+double \mbox{\hyperlink{group__operacoes_ga643c7930eb0b22d233ebcea23b151485}{norma}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}v)
+\begin{DoxyCompactList}\small\item\em Calcula a norma (módulo) de um vetor. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__operacoes_ga252aa8fc3720a996bff0724bb5b89db8}{prodint}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}v, struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}u)
+\begin{DoxyCompactList}\small\item\em Calcula o produto interno (escalar) entre dois vetores. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrição detalhada}
+Operações matemáticas sobre vetores dinâmicos. 
+
+
+
+\doxysubsection{Documentação das funções}
+\Hypertarget{group__operacoes_ga643c7930eb0b22d233ebcea23b151485}\label{group__operacoes_ga643c7930eb0b22d233ebcea23b151485} 
+\index{Operações com vetores@{Operações com vetores}!norma@{norma}}
+\index{norma@{norma}!Operações com vetores@{Operações com vetores}}
+\doxysubsubsection{\texorpdfstring{norma()}{norma()}}
+{\footnotesize\ttfamily double norma (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{v }\end{DoxyParamCaption})}
+
+
+
+Calcula a norma (módulo) de um vetor. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em v} & Ponteiro para o vetor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Norma de {\ttfamily v}, isto é, a raiz quadrada da soma dos quadrados de seus elementos. 
+\end{DoxyReturn}
+\Hypertarget{group__operacoes_ga252aa8fc3720a996bff0724bb5b89db8}\label{group__operacoes_ga252aa8fc3720a996bff0724bb5b89db8} 
+\index{Operações com vetores@{Operações com vetores}!prodint@{prodint}}
+\index{prodint@{prodint}!Operações com vetores@{Operações com vetores}}
+\doxysubsubsection{\texorpdfstring{prodint()}{prodint()}}
+{\footnotesize\ttfamily double prodint (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{v,  }\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{u }\end{DoxyParamCaption})}
+
+
+
+Calcula o produto interno (escalar) entre dois vetores. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em v} & Ponteiro para o primeiro vetor. \\
+\hline
+{\em u} & Ponteiro para o segundo vetor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Produto interno de {\ttfamily v} e {\ttfamily u}. 
+\end{DoxyReturn}
+
+\begin{DoxyRetVals}{Valores retornados}
+{\em NAN} & Se algum ponteiro for NULL ou se os vetores tiverem tamanhos diferentes (use {\ttfamily isnan()} de {\ttfamily math.\+h} para testar). \\
+\hline
+\end{DoxyRetVals}

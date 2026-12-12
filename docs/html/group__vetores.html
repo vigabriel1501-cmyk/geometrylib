@@ -1,0 +1,402 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Geometrylib: Vetores dinâmicos</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Geometrylib
+   </div>
+   <div id="projectbrief">Biblioteca de geometria</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Localizar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Funções</a>  </div>
+  <div class="headertitle"><div class="title">Vetores dinâmicos</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Vetores de <code>double</code> implementados com lista encadeada.  
+<a href="#details">Mais...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:ga0dc06d904c0ea34e5a00fd5261534272" id="r_ga0dc06d904c0ea34e5a00fd5261534272"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structelement.html">element</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__vetores.html#ga0dc06d904c0ea34e5a00fd5261534272">new_element</a> (double value)</td></tr>
+<tr class="memdesc:ga0dc06d904c0ea34e5a00fd5261534272"><td class="mdescLeft">&#160;</td><td class="mdescRight">Aloca dinamicamente um novo nó para um vetor dinâmico.  <br /></td></tr>
+<tr class="separator:ga0dc06d904c0ea34e5a00fd5261534272"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga4ea71e3b561c5420f359ac44053f58e7" id="r_ga4ea71e3b561c5420f359ac44053f58e7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__vetores.html#ga4ea71e3b561c5420f359ac44053f58e7">insert_first</a> (struct <a class="el" href="structvetor.html">vetor</a> *l, struct <a class="el" href="structelement.html">element</a> *<a class="el" href="group__vetores.html#ga0dc06d904c0ea34e5a00fd5261534272">new_element</a>)</td></tr>
+<tr class="memdesc:ga4ea71e3b561c5420f359ac44053f58e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insere um elemento no início de um vetor dinâmico.  <br /></td></tr>
+<tr class="separator:ga4ea71e3b561c5420f359ac44053f58e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga83a8baef89f4c53da2177aa4292340ef" id="r_ga83a8baef89f4c53da2177aa4292340ef"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__vetores.html#ga83a8baef89f4c53da2177aa4292340ef">insert_last</a> (struct <a class="el" href="structvetor.html">vetor</a> *l, struct <a class="el" href="structelement.html">element</a> *<a class="el" href="group__vetores.html#ga0dc06d904c0ea34e5a00fd5261534272">new_element</a>)</td></tr>
+<tr class="memdesc:ga83a8baef89f4c53da2177aa4292340ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insere um elemento no final de um vetor dinâmico.  <br /></td></tr>
+<tr class="separator:ga83a8baef89f4c53da2177aa4292340ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga846956be6c15bae062c7f5ef88d596c4" id="r_ga846956be6c15bae062c7f5ef88d596c4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__vetores.html#ga846956be6c15bae062c7f5ef88d596c4">remove_first</a> (struct <a class="el" href="structvetor.html">vetor</a> *l)</td></tr>
+<tr class="memdesc:ga846956be6c15bae062c7f5ef88d596c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove o primeiro elemento de um vetor dinâmico.  <br /></td></tr>
+<tr class="separator:ga846956be6c15bae062c7f5ef88d596c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaf916612f39775a8d95015f99a43fdd9b" id="r_gaf916612f39775a8d95015f99a43fdd9b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__vetores.html#gaf916612f39775a8d95015f99a43fdd9b">remove_last</a> (struct <a class="el" href="structvetor.html">vetor</a> *l)</td></tr>
+<tr class="memdesc:gaf916612f39775a8d95015f99a43fdd9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove o último elemento de um vetor dinâmico.  <br /></td></tr>
+<tr class="separator:gaf916612f39775a8d95015f99a43fdd9b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga32f897fca53d388cb80114f74d5b77b6" id="r_ga32f897fca53d388cb80114f74d5b77b6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__vetores.html#ga32f897fca53d388cb80114f74d5b77b6">remove_by_value</a> (struct <a class="el" href="structvetor.html">vetor</a> *l, double value)</td></tr>
+<tr class="memdesc:ga32f897fca53d388cb80114f74d5b77b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove o primeiro elemento que possui o valor informado.  <br /></td></tr>
+<tr class="separator:ga32f897fca53d388cb80114f74d5b77b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga6d7516027477ae46b2dc30e58695590a" id="r_ga6d7516027477ae46b2dc30e58695590a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__vetores.html#ga6d7516027477ae46b2dc30e58695590a">remove_by_index</a> (struct <a class="el" href="structvetor.html">vetor</a> *l, int index)</td></tr>
+<tr class="memdesc:ga6d7516027477ae46b2dc30e58695590a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove o elemento que está em uma determinada posição.  <br /></td></tr>
+<tr class="separator:ga6d7516027477ae46b2dc30e58695590a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga1b9927746fa5be2ece33ae7e3cb27031" id="r_ga1b9927746fa5be2ece33ae7e3cb27031"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__vetores.html#ga1b9927746fa5be2ece33ae7e3cb27031">free_vetor</a> (struct <a class="el" href="structvetor.html">vetor</a> *l)</td></tr>
+<tr class="memdesc:ga1b9927746fa5be2ece33ae7e3cb27031"><td class="mdescLeft">&#160;</td><td class="mdescRight">Libera toda a memória ocupada por um vetor dinâmico.  <br /></td></tr>
+<tr class="separator:ga1b9927746fa5be2ece33ae7e3cb27031"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga197c8fa1db148ef0c050fb91cba35add" id="r_ga197c8fa1db148ef0c050fb91cba35add"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__vetores.html#ga197c8fa1db148ef0c050fb91cba35add">print_vetor</a> (struct <a class="el" href="structvetor.html">vetor</a> *l)</td></tr>
+<tr class="memdesc:ga197c8fa1db148ef0c050fb91cba35add"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imprime na tela os elementos de um vetor dinâmico.  <br /></td></tr>
+<tr class="separator:ga197c8fa1db148ef0c050fb91cba35add"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descrição detalhada</h2>
+<p>Vetores de <code>double</code> implementados com lista encadeada. </p>
+<h2 class="groupheader">Documentação das funções</h2>
+<a id="ga1b9927746fa5be2ece33ae7e3cb27031" name="ga1b9927746fa5be2ece33ae7e3cb27031"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1b9927746fa5be2ece33ae7e3cb27031">&#9670;&#160;</a></span>free_vetor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void free_vetor </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structvetor.html">vetor</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Libera toda a memória ocupada por um vetor dinâmico. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para o vetor. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ga4ea71e3b561c5420f359ac44053f58e7" name="ga4ea71e3b561c5420f359ac44053f58e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4ea71e3b561c5420f359ac44053f58e7">&#9670;&#160;</a></span>insert_first()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void insert_first </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structvetor.html">vetor</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">struct <a class="el" href="structelement.html">element</a> *&#160;</td>
+          <td class="paramname"><em>new_element</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Insere um elemento no início de um vetor dinâmico. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para o vetor. </td></tr>
+    <tr><td class="paramname">new_element</td><td>Nó (criado por <a class="el" href="group__vetores.html#ga0dc06d904c0ea34e5a00fd5261534272" title="Aloca dinamicamente um novo nó para um vetor dinâmico.">new_element()</a>) que será inserido. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ga83a8baef89f4c53da2177aa4292340ef" name="ga83a8baef89f4c53da2177aa4292340ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga83a8baef89f4c53da2177aa4292340ef">&#9670;&#160;</a></span>insert_last()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void insert_last </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structvetor.html">vetor</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">struct <a class="el" href="structelement.html">element</a> *&#160;</td>
+          <td class="paramname"><em>new_element</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Insere um elemento no final de um vetor dinâmico. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para o vetor. </td></tr>
+    <tr><td class="paramname">new_element</td><td>Nó (criado por <a class="el" href="group__vetores.html#ga0dc06d904c0ea34e5a00fd5261534272" title="Aloca dinamicamente um novo nó para um vetor dinâmico.">new_element()</a>) que será inserido. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ga0dc06d904c0ea34e5a00fd5261534272" name="ga0dc06d904c0ea34e5a00fd5261534272"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0dc06d904c0ea34e5a00fd5261534272">&#9670;&#160;</a></span>new_element()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">struct <a class="el" href="structelement.html">element</a> * new_element </td>
+          <td>(</td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>value</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Aloca dinamicamente um novo nó para um vetor dinâmico. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">value</td><td>Valor que será guardado no nó. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Ponteiro para o novo nó, com <code>next</code> igual a NULL. </dd></dl>
+<dl class="section note"><dt>Nota</dt><dd>O nó deve ser inserido em um vetor (<a class="el" href="group__vetores.html#ga4ea71e3b561c5420f359ac44053f58e7" title="Insere um elemento no início de um vetor dinâmico.">insert_first()</a> ou <a class="el" href="group__vetores.html#ga83a8baef89f4c53da2177aa4292340ef" title="Insere um elemento no final de um vetor dinâmico.">insert_last()</a>) e liberado depois com <a class="el" href="group__vetores.html#ga1b9927746fa5be2ece33ae7e3cb27031" title="Libera toda a memória ocupada por um vetor dinâmico.">free_vetor()</a>. </dd></dl>
+
+</div>
+</div>
+<a id="ga197c8fa1db148ef0c050fb91cba35add" name="ga197c8fa1db148ef0c050fb91cba35add"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga197c8fa1db148ef0c050fb91cba35add">&#9670;&#160;</a></span>print_vetor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void print_vetor </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structvetor.html">vetor</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Imprime na tela os elementos de um vetor dinâmico. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para o vetor. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ga6d7516027477ae46b2dc30e58695590a" name="ga6d7516027477ae46b2dc30e58695590a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6d7516027477ae46b2dc30e58695590a">&#9670;&#160;</a></span>remove_by_index()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void remove_by_index </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structvetor.html">vetor</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>index</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remove o elemento que está em uma determinada posição. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para o vetor. </td></tr>
+    <tr><td class="paramname">index</td><td>Posição do elemento (começa em 0). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Nota</dt><dd>Se <code>index</code> for menor que 0 ou maior ou igual a <code>l-&gt;n</code>, nada é removido. </dd></dl>
+
+</div>
+</div>
+<a id="ga32f897fca53d388cb80114f74d5b77b6" name="ga32f897fca53d388cb80114f74d5b77b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga32f897fca53d388cb80114f74d5b77b6">&#9670;&#160;</a></span>remove_by_value()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void remove_by_value </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structvetor.html">vetor</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>value</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remove o primeiro elemento que possui o valor informado. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para o vetor. </td></tr>
+    <tr><td class="paramname">value</td><td>Valor numérico a ser procurado e removido. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ga846956be6c15bae062c7f5ef88d596c4" name="ga846956be6c15bae062c7f5ef88d596c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga846956be6c15bae062c7f5ef88d596c4">&#9670;&#160;</a></span>remove_first()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void remove_first </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structvetor.html">vetor</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remove o primeiro elemento de um vetor dinâmico. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para o vetor. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="gaf916612f39775a8d95015f99a43fdd9b" name="gaf916612f39775a8d95015f99a43fdd9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf916612f39775a8d95015f99a43fdd9b">&#9670;&#160;</a></span>remove_last()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void remove_last </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structvetor.html">vetor</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remove o último elemento de um vetor dinâmico. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para o vetor. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

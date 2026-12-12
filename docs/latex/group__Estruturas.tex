@@ -1,0 +1,629 @@
+\doxysection{de dados}
+\hypertarget{group__Estruturas}{}\label{group__Estruturas}\index{de dados@{de dados}}
+
+
+estruturas de dados da biblioteca  
+
+
+\doxysubsubsection*{Funções}
+\begin{DoxyCompactItemize}
+\item 
+double \mbox{\hyperlink{group__Estruturas_ga823b5f09570ebcb3b3502b39fdff01d7}{distancia}} (\mbox{\hyperlink{structponto}{ponto}} p1, \mbox{\hyperlink{structponto}{ponto}} p2)
+\begin{DoxyCompactList}\small\item\em Função que calcula a distancia entre dois pontos. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structponto}{ponto}} \mbox{\hyperlink{group__Estruturas_gaedbca440cddf8b5a60b8e3df258de546}{ponto\+\_\+medio}} (\mbox{\hyperlink{structponto}{ponto}} p1, \mbox{\hyperlink{structponto}{ponto}} p2)
+\begin{DoxyCompactList}\small\item\em calcula o ponto médio entre dois pontos \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__Estruturas_gae675051fb18c513af9bc7c6f2e5eaba3}{graus\+\_\+para\+\_\+rad}} (double graus)
+\begin{DoxyCompactList}\small\item\em Essa função faz a converção de um valor de um ângulo expresso em graus para radianos. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__Estruturas_ga40d92853138bf0cc80fb5603fb855a87}{rad\+\_\+para\+\_\+graus}} (double rad)
+\begin{DoxyCompactList}\small\item\em Essa função realiza a conversão do valor de um ângulo expresso em radianos para graus. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__Estruturas_ga1fdc9b4e740a00a5c6a5feaa121c8285}{area\+\_\+retangulo}} (double base, double altura)
+\begin{DoxyCompactList}\small\item\em Essa função calcula a área de um retangulo. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__Estruturas_gacf70cb4950921eff673601fef0983be9}{area\+\_\+triangulo}} (double base, double altura)
+\begin{DoxyCompactList}\small\item\em Essa função calcula a área de um triangulo. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__Estruturas_gacf29cc4fa696e5819a765bc973c85e34}{area\+\_\+circulo}} (double raio)
+\begin{DoxyCompactList}\small\item\em Essa função calcula a área de um circulo. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__Estruturas_ga83e385691fc77feadc761f9047cd2d9f}{perimetro\+\_\+retangulo}} (double base, double altura)
+\begin{DoxyCompactList}\small\item\em Essa função calcula o perimetro de um retangulo. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__Estruturas_gac0cf878ff69f65ed8ff9fd1efe1b716c}{perimetro\+\_\+triangulo}} (\mbox{\hyperlink{structponto}{ponto}} p1, \mbox{\hyperlink{structponto}{ponto}} p2, \mbox{\hyperlink{structponto}{ponto}} p3)
+\begin{DoxyCompactList}\small\item\em Essa função calcula o perimetro de um triangulo. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__Estruturas_ga15949d3fba2683ed8f625ae5d8ed2669}{perimetro\+\_\+circulo}} (double raio)
+\begin{DoxyCompactList}\small\item\em Essa função calcula o perimetro de um círculo. \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{group__Estruturas_ga0dc06d904c0ea34e5a00fd5261534272}{new\+\_\+element}} (double value)
+\begin{DoxyCompactList}\small\item\em Essa função aloca dinamicamente um novo nó para uma vetor dinamico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__Estruturas_ga4ea71e3b561c5420f359ac44053f58e7}{insert\+\_\+first}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l, struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{group__Estruturas_ga0dc06d904c0ea34e5a00fd5261534272}{new\+\_\+element}})
+\begin{DoxyCompactList}\small\item\em Essa função insere um elemento ao inicio de um vetor dinamico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__Estruturas_ga83a8baef89f4c53da2177aa4292340ef}{insert\+\_\+last}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l, struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{group__Estruturas_ga0dc06d904c0ea34e5a00fd5261534272}{new\+\_\+element}})
+\begin{DoxyCompactList}\small\item\em Essa função insere um elemento ao final de um vetor dinamico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__Estruturas_ga846956be6c15bae062c7f5ef88d596c4}{remove\+\_\+first}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Essa função remove um elemento ao inicio de um vetor dinamico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__Estruturas_gaf916612f39775a8d95015f99a43fdd9b}{remove\+\_\+last}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Essa função remove um elemento ao final de um vetor dinamico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__Estruturas_ga32f897fca53d388cb80114f74d5b77b6}{remove\+\_\+by\+\_\+value}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l, double value)
+\begin{DoxyCompactList}\small\item\em Essa função remove um elemento referente ao valor numeríco de um dos elementos do vetor dinamico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__Estruturas_ga6d7516027477ae46b2dc30e58695590a}{remove\+\_\+by\+\_\+index}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l, int index)
+\begin{DoxyCompactList}\small\item\em Essa função remove um elemento referente a posição de um dos elementos do vetor dinamico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__Estruturas_ga1b9927746fa5be2ece33ae7e3cb27031}{free\+\_\+vetor}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Essa função faz a liberação da memória ocupada por um vetor dinamico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__Estruturas_ga197c8fa1db148ef0c050fb91cba35add}{print\+\_\+vetor}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Essa função faz a impressão de um vetor dinamico. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__Estruturas_ga643c7930eb0b22d233ebcea23b151485}{norma}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}v)
+\item 
+double \mbox{\hyperlink{group__Estruturas_ga252aa8fc3720a996bff0724bb5b89db8}{prodint}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}v, struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}u)
+\item 
+struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{group__Estruturas_gae80a3d61f778cfd2bf456fdbeb1cf4b9}{new\+\_\+element\+\_\+ponto}} (\mbox{\hyperlink{structponto}{ponto}} p)
+\begin{DoxyCompactList}\small\item\em Essa função aloca dinamicamente um novo nó para uma vetor dinamico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__Estruturas_gae8e690f8567265381b88877987ea0c73}{insert\+\_\+last\+\_\+ponto}} (struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}l, struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}} \texorpdfstring{$\ast$}{*}novo)
+\begin{DoxyCompactList}\small\item\em Essa função remove um elemento ao inicio de um vetor dinamico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__Estruturas_gaa9b26593feaee07b9849479199e3ee06}{free\+\_\+vetor\+\_\+pontos}} (struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Essa função faz a liberação da memória ocupada por um vetor dinamico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__Estruturas_ga6fc77311103ea615b007974ae6e3fdba}{print\+\_\+vetor\+\_\+pontos}} (struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Essa função faz a impressão de um vetor dinamico. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__Estruturas_ga7a0f9ca54f6077ef10abdba0b61fa7ee}{area\+\_\+poligono\+\_\+covexo}} (struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em essa função recebe um vetor dinamico de pontos e calcula a área (É DE SUMA IMPOTANCIA QUE O PONTOS ESTEJAM ORDENADOS!) \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Variáveis}
+\begin{DoxyCompactItemize}
+\item 
+double \mbox{\hyperlink{group__Estruturas_ga43d7f1fa71e6a8dfc98df693bcbc557a}{ponto\+::x}}
+\item 
+double \mbox{\hyperlink{group__Estruturas_gab72f04ad0f7f1aaa61ba1d0977d72893}{ponto\+::y}}
+\item 
+double \mbox{\hyperlink{group__Estruturas_ga68937164f3628ce1ea9266ebda3375b7}{element\+::value}}
+\item 
+struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{group__Estruturas_gaaafe0042496c2573c14b8f5c6be41edb}{element\+::next}}
+\item 
+struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{group__Estruturas_gafbb15594e9805bf15ebc55cc8d1af074}{vetor\+::first}}
+\item 
+int \mbox{\hyperlink{group__Estruturas_gaa851e159e28d9b7a0ac99f012b7767f8}{vetor\+::n}}
+\item 
+\mbox{\hyperlink{structponto}{ponto}} \mbox{\hyperlink{group__Estruturas_gae87f62472717658f44561358ccb97448}{element\+\_\+ponto\+::p}}
+\item 
+struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{group__Estruturas_ga9b17455b77c01980bb45d9cc87ee9543}{element\+\_\+ponto\+::next}}
+\item 
+struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{group__Estruturas_gaf5446744ddc950dc8ba302e57936101e}{vetor\+\_\+pontos\+::first}}
+\item 
+int \mbox{\hyperlink{group__Estruturas_gaeafc0adda5b38c4ea9bfc1a5be7f47c6}{vetor\+\_\+pontos\+::n}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrição detalhada}
+estruturas de dados da biblioteca 
+
+
+
+\doxysubsection{Documentação das funções}
+\Hypertarget{group__Estruturas_gacf29cc4fa696e5819a765bc973c85e34}\label{group__Estruturas_gacf29cc4fa696e5819a765bc973c85e34} 
+\index{de dados@{de dados}!area\_circulo@{area\_circulo}}
+\index{area\_circulo@{area\_circulo}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{area\_circulo()}{area\_circulo()}}
+{\footnotesize\ttfamily double area\+\_\+circulo (\begin{DoxyParamCaption}\item[{double}]{raio }\end{DoxyParamCaption})}
+
+
+
+Essa função calcula a área de um circulo. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em raio} & Raio do círculo do tipo \textquotesingle{}double\textquotesingle{} \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna o valor da área do tipo \textquotesingle{}double\textquotesingle{} 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga7a0f9ca54f6077ef10abdba0b61fa7ee}\label{group__Estruturas_ga7a0f9ca54f6077ef10abdba0b61fa7ee} 
+\index{de dados@{de dados}!area\_poligono\_covexo@{area\_poligono\_covexo}}
+\index{area\_poligono\_covexo@{area\_poligono\_covexo}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{area\_poligono\_covexo()}{area\_poligono\_covexo()}}
+{\footnotesize\ttfamily double area\+\_\+poligono\+\_\+covexo (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+essa função recebe um vetor dinamico de pontos e calcula a área (É DE SUMA IMPOTANCIA QUE O PONTOS ESTEJAM ORDENADOS!) 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em l} & recebe o endereço de uma lista encadeada do tipo ponto \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+retorna a área que é calculada a partir do teorema do cadarço 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga1fdc9b4e740a00a5c6a5feaa121c8285}\label{group__Estruturas_ga1fdc9b4e740a00a5c6a5feaa121c8285} 
+\index{de dados@{de dados}!area\_retangulo@{area\_retangulo}}
+\index{area\_retangulo@{area\_retangulo}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{area\_retangulo()}{area\_retangulo()}}
+{\footnotesize\ttfamily double area\+\_\+retangulo (\begin{DoxyParamCaption}\item[{double}]{base,  }\item[{double}]{altura }\end{DoxyParamCaption})}
+
+
+
+Essa função calcula a área de um retangulo. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em base} & Base do retangulo do tipo \textquotesingle{}double\textquotesingle{} \\
+\hline
+{\em altura} & Altura do triangulo do tipo \textquotesingle{}double\textquotesingle{} \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna a área do retangulo do tipo \textquotesingle{}double\textquotesingle{} 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_gacf70cb4950921eff673601fef0983be9}\label{group__Estruturas_gacf70cb4950921eff673601fef0983be9} 
+\index{de dados@{de dados}!area\_triangulo@{area\_triangulo}}
+\index{area\_triangulo@{area\_triangulo}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{area\_triangulo()}{area\_triangulo()}}
+{\footnotesize\ttfamily double area\+\_\+triangulo (\begin{DoxyParamCaption}\item[{double}]{base,  }\item[{double}]{altura }\end{DoxyParamCaption})}
+
+
+
+Essa função calcula a área de um triangulo. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em base} & Base do triangulo do tipo \textquotesingle{}double\textquotesingle{} \\
+\hline
+{\em Altura} & Altura do tringulo do tipo \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna a área do triangulo do tipo \textquotesingle{}double\textquotesingle{} 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga823b5f09570ebcb3b3502b39fdff01d7}\label{group__Estruturas_ga823b5f09570ebcb3b3502b39fdff01d7} 
+\index{de dados@{de dados}!distancia@{distancia}}
+\index{distancia@{distancia}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{distancia()}{distancia()}}
+{\footnotesize\ttfamily double distancia (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structponto}{ponto}}}]{p1,  }\item[{\mbox{\hyperlink{structponto}{ponto}}}]{p2 }\end{DoxyParamCaption})}
+
+
+
+Função que calcula a distancia entre dois pontos. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em p1} & variável do tipo ponto \\
+\hline
+{\em p2} & variável do tipo ponto \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+retorna a distancia (do tipo double) entre os dois pontos 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga1b9927746fa5be2ece33ae7e3cb27031}\label{group__Estruturas_ga1b9927746fa5be2ece33ae7e3cb27031} 
+\index{de dados@{de dados}!free\_vetor@{free\_vetor}}
+\index{free\_vetor@{free\_vetor}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{free\_vetor()}{free\_vetor()}}
+{\footnotesize\ttfamily void free\+\_\+vetor (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+Essa função faz a liberação da memória ocupada por um vetor dinamico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em vetor} & Ponteiro para o endereço do vetor dinamico \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorno do tipo void 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_gaa9b26593feaee07b9849479199e3ee06}\label{group__Estruturas_gaa9b26593feaee07b9849479199e3ee06} 
+\index{de dados@{de dados}!free\_vetor\_pontos@{free\_vetor\_pontos}}
+\index{free\_vetor\_pontos@{free\_vetor\_pontos}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{free\_vetor\_pontos()}{free\_vetor\_pontos()}}
+{\footnotesize\ttfamily void free\+\_\+vetor\+\_\+pontos (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+Essa função faz a liberação da memória ocupada por um vetor dinamico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em vetor} & Ponteiro para o endereço do vetor dinamico \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorno do tipo void 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_gae675051fb18c513af9bc7c6f2e5eaba3}\label{group__Estruturas_gae675051fb18c513af9bc7c6f2e5eaba3} 
+\index{de dados@{de dados}!graus\_para\_rad@{graus\_para\_rad}}
+\index{graus\_para\_rad@{graus\_para\_rad}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{graus\_para\_rad()}{graus\_para\_rad()}}
+{\footnotesize\ttfamily double graus\+\_\+para\+\_\+rad (\begin{DoxyParamCaption}\item[{double}]{graus }\end{DoxyParamCaption})}
+
+
+
+Essa função faz a converção de um valor de um ângulo expresso em graus para radianos. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em graus} & Recebe um valor do tipo \textquotesingle{}double\textquotesingle{} que está em graus \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna o valor do tipo \textquotesingle{}double\textquotesingle{} convertido para radianos 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga4ea71e3b561c5420f359ac44053f58e7}\label{group__Estruturas_ga4ea71e3b561c5420f359ac44053f58e7} 
+\index{de dados@{de dados}!insert\_first@{insert\_first}}
+\index{insert\_first@{insert\_first}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{insert\_first()}{insert\_first()}}
+{\footnotesize\ttfamily void insert\+\_\+first (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l,  }\item[{struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}}]{new\+\_\+element }\end{DoxyParamCaption})}
+
+
+
+Essa função insere um elemento ao inicio de um vetor dinamico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em vetor} & Ponteiro para o endereço do vetor \\
+\hline
+{\em element} & Elemento que será inserido no vetor \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorno do tipo void 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga83a8baef89f4c53da2177aa4292340ef}\label{group__Estruturas_ga83a8baef89f4c53da2177aa4292340ef} 
+\index{de dados@{de dados}!insert\_last@{insert\_last}}
+\index{insert\_last@{insert\_last}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{insert\_last()}{insert\_last()}}
+{\footnotesize\ttfamily void insert\+\_\+last (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l,  }\item[{struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}}]{new\+\_\+element }\end{DoxyParamCaption})}
+
+
+
+Essa função insere um elemento ao final de um vetor dinamico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em vetor} & Ponteiro para o endereço do vetor \\
+\hline
+{\em element} & Elemento que será inserido no vetor \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorno do tipo void 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_gae8e690f8567265381b88877987ea0c73}\label{group__Estruturas_gae8e690f8567265381b88877987ea0c73} 
+\index{de dados@{de dados}!insert\_last\_ponto@{insert\_last\_ponto}}
+\index{insert\_last\_ponto@{insert\_last\_ponto}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{insert\_last\_ponto()}{insert\_last\_ponto()}}
+{\footnotesize\ttfamily void insert\+\_\+last\+\_\+ponto (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}}]{l,  }\item[{struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}} \texorpdfstring{$\ast$}{*}}]{novo }\end{DoxyParamCaption})}
+
+
+
+Essa função remove um elemento ao inicio de um vetor dinamico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em vetor} & Ponteiro para o endereço do vetor \\
+\hline
+{\em element} & Elemento que será inserido no vetor \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorno do tipo void 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga0dc06d904c0ea34e5a00fd5261534272}\label{group__Estruturas_ga0dc06d904c0ea34e5a00fd5261534272} 
+\index{de dados@{de dados}!new\_element@{new\_element}}
+\index{new\_element@{new\_element}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{new\_element()}{new\_element()}}
+{\footnotesize\ttfamily struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*} new\+\_\+element (\begin{DoxyParamCaption}\item[{double}]{value }\end{DoxyParamCaption})}
+
+
+
+Essa função aloca dinamicamente um novo nó para uma vetor dinamico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em value} & Recebe o valo que deseja ser associado ao nó do tipo \textquotesingle{}double\textquotesingle{} \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna um ponteiro para o novo nó do tipo \textquotesingle{}struct element\textquotesingle{} 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_gae80a3d61f778cfd2bf456fdbeb1cf4b9}\label{group__Estruturas_gae80a3d61f778cfd2bf456fdbeb1cf4b9} 
+\index{de dados@{de dados}!new\_element\_ponto@{new\_element\_ponto}}
+\index{new\_element\_ponto@{new\_element\_ponto}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{new\_element\_ponto()}{new\_element\_ponto()}}
+{\footnotesize\ttfamily struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}} \texorpdfstring{$\ast$}{*} new\+\_\+element\+\_\+ponto (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structponto}{ponto}}}]{p }\end{DoxyParamCaption})}
+
+
+
+Essa função aloca dinamicamente um novo nó para uma vetor dinamico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em value} & Recebe o valo que deseja ser associado ao nó do tipo \textquotesingle{}ponto\textquotesingle{} \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna um ponteiro para o novo nó do tipo \textquotesingle{}struct element\textquotesingle{} 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga643c7930eb0b22d233ebcea23b151485}\label{group__Estruturas_ga643c7930eb0b22d233ebcea23b151485} 
+\index{de dados@{de dados}!norma@{norma}}
+\index{norma@{norma}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{norma()}{norma()}}
+{\footnotesize\ttfamily double norma (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{v }\end{DoxyParamCaption})}
+
+\Hypertarget{group__Estruturas_ga15949d3fba2683ed8f625ae5d8ed2669}\label{group__Estruturas_ga15949d3fba2683ed8f625ae5d8ed2669} 
+\index{de dados@{de dados}!perimetro\_circulo@{perimetro\_circulo}}
+\index{perimetro\_circulo@{perimetro\_circulo}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{perimetro\_circulo()}{perimetro\_circulo()}}
+{\footnotesize\ttfamily double perimetro\+\_\+circulo (\begin{DoxyParamCaption}\item[{double}]{raio }\end{DoxyParamCaption})}
+
+
+
+Essa função calcula o perimetro de um círculo. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em raio} & Raio do círculo do tipo \textquotesingle{}double\textquotesingle{} \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna o perimetro do triangulo do tipo \textquotesingle{}double\textquotesingle{} 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga83e385691fc77feadc761f9047cd2d9f}\label{group__Estruturas_ga83e385691fc77feadc761f9047cd2d9f} 
+\index{de dados@{de dados}!perimetro\_retangulo@{perimetro\_retangulo}}
+\index{perimetro\_retangulo@{perimetro\_retangulo}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{perimetro\_retangulo()}{perimetro\_retangulo()}}
+{\footnotesize\ttfamily double perimetro\+\_\+retangulo (\begin{DoxyParamCaption}\item[{double}]{base,  }\item[{double}]{altura }\end{DoxyParamCaption})}
+
+
+
+Essa função calcula o perimetro de um retangulo. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em base} & Base do retangulo do tipo \textquotesingle{}double\textquotesingle{} \\
+\hline
+{\em altura} & Altura do retangulo do tipo \textquotesingle{}double\textquotesingle{} \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna o perimetro do retangulo do tipo \textquotesingle{}double\textquotesingle{} 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_gac0cf878ff69f65ed8ff9fd1efe1b716c}\label{group__Estruturas_gac0cf878ff69f65ed8ff9fd1efe1b716c} 
+\index{de dados@{de dados}!perimetro\_triangulo@{perimetro\_triangulo}}
+\index{perimetro\_triangulo@{perimetro\_triangulo}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{perimetro\_triangulo()}{perimetro\_triangulo()}}
+{\footnotesize\ttfamily double perimetro\+\_\+triangulo (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structponto}{ponto}}}]{p1,  }\item[{\mbox{\hyperlink{structponto}{ponto}}}]{p2,  }\item[{\mbox{\hyperlink{structponto}{ponto}}}]{p3 }\end{DoxyParamCaption})}
+
+
+
+Essa função calcula o perimetro de um triangulo. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em p1} & vertice do triangulo do tipo \textquotesingle{}ponto\textquotesingle{} \\
+\hline
+{\em p2} & vertice do triangulo do tipo \textquotesingle{}ponto\textquotesingle{} \\
+\hline
+{\em p3} & vertice do triangulo do tipo \textquotesingle{}ponto\textquotesingle{} \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna o perimetro do triangulo do tipo \textquotesingle{}double\textquotesingle{} 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_gaedbca440cddf8b5a60b8e3df258de546}\label{group__Estruturas_gaedbca440cddf8b5a60b8e3df258de546} 
+\index{de dados@{de dados}!ponto\_medio@{ponto\_medio}}
+\index{ponto\_medio@{ponto\_medio}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{ponto\_medio()}{ponto\_medio()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structponto}{ponto}} ponto\+\_\+medio (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structponto}{ponto}}}]{p1,  }\item[{\mbox{\hyperlink{structponto}{ponto}}}]{p2 }\end{DoxyParamCaption})}
+
+
+
+calcula o ponto médio entre dois pontos 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em p1} & variavel do tipo ponto \\
+\hline
+{\em p2} & variavel do tipo ponto \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+retorna uma estrutura do tipo ponto que armazena o ponto médio 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga197c8fa1db148ef0c050fb91cba35add}\label{group__Estruturas_ga197c8fa1db148ef0c050fb91cba35add} 
+\index{de dados@{de dados}!print\_vetor@{print\_vetor}}
+\index{print\_vetor@{print\_vetor}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{print\_vetor()}{print\_vetor()}}
+{\footnotesize\ttfamily void print\+\_\+vetor (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+Essa função faz a impressão de um vetor dinamico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em vetor} & Ponteiro para o endereço do vetor dinamico \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorno do tipo void 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga6fc77311103ea615b007974ae6e3fdba}\label{group__Estruturas_ga6fc77311103ea615b007974ae6e3fdba} 
+\index{de dados@{de dados}!print\_vetor\_pontos@{print\_vetor\_pontos}}
+\index{print\_vetor\_pontos@{print\_vetor\_pontos}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{print\_vetor\_pontos()}{print\_vetor\_pontos()}}
+{\footnotesize\ttfamily void print\+\_\+vetor\+\_\+pontos (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+Essa função faz a impressão de um vetor dinamico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em vetor} & Ponteiro para o endereço do vetor dinamico \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorno do tipo void 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga252aa8fc3720a996bff0724bb5b89db8}\label{group__Estruturas_ga252aa8fc3720a996bff0724bb5b89db8} 
+\index{de dados@{de dados}!prodint@{prodint}}
+\index{prodint@{prodint}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{prodint()}{prodint()}}
+{\footnotesize\ttfamily double prodint (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{v,  }\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{u }\end{DoxyParamCaption})}
+
+\Hypertarget{group__Estruturas_ga40d92853138bf0cc80fb5603fb855a87}\label{group__Estruturas_ga40d92853138bf0cc80fb5603fb855a87} 
+\index{de dados@{de dados}!rad\_para\_graus@{rad\_para\_graus}}
+\index{rad\_para\_graus@{rad\_para\_graus}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{rad\_para\_graus()}{rad\_para\_graus()}}
+{\footnotesize\ttfamily double rad\+\_\+para\+\_\+graus (\begin{DoxyParamCaption}\item[{double}]{rad }\end{DoxyParamCaption})}
+
+
+
+Essa função realiza a conversão do valor de um ângulo expresso em radianos para graus. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em rad} & Recebe um valor do tipo \textquotesingle{}double\textquotesingle{} que está em radianos \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+retorna o valor do tipo \textquotesingle{}double\textquotesingle{} convertido para graus 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga6d7516027477ae46b2dc30e58695590a}\label{group__Estruturas_ga6d7516027477ae46b2dc30e58695590a} 
+\index{de dados@{de dados}!remove\_by\_index@{remove\_by\_index}}
+\index{remove\_by\_index@{remove\_by\_index}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{remove\_by\_index()}{remove\_by\_index()}}
+{\footnotesize\ttfamily void remove\+\_\+by\+\_\+index (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l,  }\item[{int}]{index }\end{DoxyParamCaption})}
+
+
+
+Essa função remove um elemento referente a posição de um dos elementos do vetor dinamico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em vetor} & Ponteiro para o endereço do vetor \\
+\hline
+{\em index} & Valor numérico referente a uma posição do vetor do tipo \textquotesingle{}int\textquotesingle{} \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorno do tipo void 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga32f897fca53d388cb80114f74d5b77b6}\label{group__Estruturas_ga32f897fca53d388cb80114f74d5b77b6} 
+\index{de dados@{de dados}!remove\_by\_value@{remove\_by\_value}}
+\index{remove\_by\_value@{remove\_by\_value}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{remove\_by\_value()}{remove\_by\_value()}}
+{\footnotesize\ttfamily void remove\+\_\+by\+\_\+value (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l,  }\item[{double}]{value }\end{DoxyParamCaption})}
+
+
+
+Essa função remove um elemento referente ao valor numeríco de um dos elementos do vetor dinamico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em vetor} & Ponteiro para o endereço do vetor \\
+\hline
+{\em value} & Valor numérico do tipo \textquotesingle{}double\textquotesingle{} \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorno do tipo void 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_ga846956be6c15bae062c7f5ef88d596c4}\label{group__Estruturas_ga846956be6c15bae062c7f5ef88d596c4} 
+\index{de dados@{de dados}!remove\_first@{remove\_first}}
+\index{remove\_first@{remove\_first}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{remove\_first()}{remove\_first()}}
+{\footnotesize\ttfamily void remove\+\_\+first (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+Essa função remove um elemento ao inicio de um vetor dinamico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em vetor} & Ponteiro para o endereço do vetor \\
+\hline
+{\em element} & Elemento que será inserido no vetor \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorno do tipo void 
+\end{DoxyReturn}
+\Hypertarget{group__Estruturas_gaf916612f39775a8d95015f99a43fdd9b}\label{group__Estruturas_gaf916612f39775a8d95015f99a43fdd9b} 
+\index{de dados@{de dados}!remove\_last@{remove\_last}}
+\index{remove\_last@{remove\_last}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{remove\_last()}{remove\_last()}}
+{\footnotesize\ttfamily void remove\+\_\+last (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+Essa função remove um elemento ao final de um vetor dinamico. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em vetor} & Ponteiro para o endereço do vetor \\
+\hline
+{\em element} & Elemento que será inserido no vetor \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorno do tipo void 
+\end{DoxyReturn}
+
+
+\doxysubsection{Documentação das variáveis}
+\Hypertarget{group__Estruturas_gafbb15594e9805bf15ebc55cc8d1af074}\label{group__Estruturas_gafbb15594e9805bf15ebc55cc8d1af074} 
+\index{de dados@{de dados}!first@{first}}
+\index{first@{first}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{first}{first}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily struct \mbox{\hyperlink{structelement}{element}}\texorpdfstring{$\ast$}{*} vetor\+::first}
+
+\Hypertarget{group__Estruturas_gaf5446744ddc950dc8ba302e57936101e}\label{group__Estruturas_gaf5446744ddc950dc8ba302e57936101e} 
+\index{de dados@{de dados}!first@{first}}
+\index{first@{first}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{first}{first}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}}\texorpdfstring{$\ast$}{*} vetor\+\_\+pontos\+::first}
+
+\Hypertarget{group__Estruturas_gaa851e159e28d9b7a0ac99f012b7767f8}\label{group__Estruturas_gaa851e159e28d9b7a0ac99f012b7767f8} 
+\index{de dados@{de dados}!n@{n}}
+\index{n@{n}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{n}{n}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily int vetor\+::n}
+
+variável do tipo inteiro que diz a quantidade de elementos do vetor \Hypertarget{group__Estruturas_gaeafc0adda5b38c4ea9bfc1a5be7f47c6}\label{group__Estruturas_gaeafc0adda5b38c4ea9bfc1a5be7f47c6} 
+\index{de dados@{de dados}!n@{n}}
+\index{n@{n}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{n}{n}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily int vetor\+\_\+pontos\+::n}
+
+variável do tipo inteiro que diz a quantidade de elementos do vetor \Hypertarget{group__Estruturas_gaaafe0042496c2573c14b8f5c6be41edb}\label{group__Estruturas_gaaafe0042496c2573c14b8f5c6be41edb} 
+\index{de dados@{de dados}!next@{next}}
+\index{next@{next}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{next}{next}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily struct \mbox{\hyperlink{structelement}{element}}\texorpdfstring{$\ast$}{*} element\+::next}
+
+ponteiro que aponta para o proximo elemento \Hypertarget{group__Estruturas_ga9b17455b77c01980bb45d9cc87ee9543}\label{group__Estruturas_ga9b17455b77c01980bb45d9cc87ee9543} 
+\index{de dados@{de dados}!next@{next}}
+\index{next@{next}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{next}{next}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}}\texorpdfstring{$\ast$}{*} element\+\_\+ponto\+::next}
+
+ponteiro que aponta para o proximo elemento \Hypertarget{group__Estruturas_gae87f62472717658f44561358ccb97448}\label{group__Estruturas_gae87f62472717658f44561358ccb97448} 
+\index{de dados@{de dados}!p@{p}}
+\index{p@{p}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{p}{p}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structponto}{ponto}} element\+\_\+ponto\+::p}
+
+valor do elemento na lista encadeada \Hypertarget{group__Estruturas_ga68937164f3628ce1ea9266ebda3375b7}\label{group__Estruturas_ga68937164f3628ce1ea9266ebda3375b7} 
+\index{de dados@{de dados}!value@{value}}
+\index{value@{value}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{value}{value}}
+{\footnotesize\ttfamily double element\+::value}
+
+valor do elemento na lista encadeada \Hypertarget{group__Estruturas_ga43d7f1fa71e6a8dfc98df693bcbc557a}\label{group__Estruturas_ga43d7f1fa71e6a8dfc98df693bcbc557a} 
+\index{de dados@{de dados}!x@{x}}
+\index{x@{x}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{x}{x}}
+{\footnotesize\ttfamily double ponto\+::x}
+
+coredenada do eixo X \Hypertarget{group__Estruturas_gab72f04ad0f7f1aaa61ba1d0977d72893}\label{group__Estruturas_gab72f04ad0f7f1aaa61ba1d0977d72893} 
+\index{de dados@{de dados}!y@{y}}
+\index{y@{y}!de dados@{de dados}}
+\doxysubsubsection{\texorpdfstring{y}{y}}
+{\footnotesize\ttfamily double ponto\+::y}
+
+cordenada do eixo Y 

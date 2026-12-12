@@ -1,0 +1,68 @@
+\doxysection{Referência ao ficheiro geometrylib.\+c}
+\hypertarget{geometrylib_8c}{}\label{geometrylib_8c}\index{geometrylib.c@{geometrylib.c}}
+{\ttfamily \#include $<$stdio.\+h$>$}\newline
+{\ttfamily \#include $<$stdlib.\+h$>$}\newline
+{\ttfamily \#include $<$math.\+h$>$}\newline
+{\ttfamily \#include "{}geometrylib.\+h"{}}\newline
+Diagrama de dependências de inclusão para geometrylib.\+c\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{geometrylib_8c__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Funções}
+\begin{DoxyCompactItemize}
+\item 
+double \mbox{\hyperlink{group__pontos_ga823b5f09570ebcb3b3502b39fdff01d7}{distancia}} (\mbox{\hyperlink{structponto}{ponto}} p1, \mbox{\hyperlink{structponto}{ponto}} p2)
+\begin{DoxyCompactList}\small\item\em Calcula a distância entre dois pontos. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structponto}{ponto}} \mbox{\hyperlink{group__pontos_gaedbca440cddf8b5a60b8e3df258de546}{ponto\+\_\+medio}} (\mbox{\hyperlink{structponto}{ponto}} p1, \mbox{\hyperlink{structponto}{ponto}} p2)
+\begin{DoxyCompactList}\small\item\em Calcula o ponto médio entre dois pontos. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__angulos_gae675051fb18c513af9bc7c6f2e5eaba3}{graus\+\_\+para\+\_\+rad}} (double graus)
+\begin{DoxyCompactList}\small\item\em Converte um ângulo de graus para radianos. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__angulos_ga40d92853138bf0cc80fb5603fb855a87}{rad\+\_\+para\+\_\+graus}} (double rad)
+\begin{DoxyCompactList}\small\item\em Converte um ângulo de radianos para graus. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__areas_ga1fdc9b4e740a00a5c6a5feaa121c8285}{area\+\_\+retangulo}} (double base, double altura)
+\begin{DoxyCompactList}\small\item\em Calcula a área de um retângulo. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__areas_gacf70cb4950921eff673601fef0983be9}{area\+\_\+triangulo}} (double base, double altura)
+\begin{DoxyCompactList}\small\item\em Calcula a área de um triângulo a partir da base e da altura. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__areas_gacf29cc4fa696e5819a765bc973c85e34}{area\+\_\+circulo}} (double raio)
+\begin{DoxyCompactList}\small\item\em Calcula a área de um círculo. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__perimetros_ga83e385691fc77feadc761f9047cd2d9f}{perimetro\+\_\+retangulo}} (double base, double altura)
+\begin{DoxyCompactList}\small\item\em Calcula o perímetro de um retângulo. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__perimetros_gac0cf878ff69f65ed8ff9fd1efe1b716c}{perimetro\+\_\+triangulo}} (\mbox{\hyperlink{structponto}{ponto}} p1, \mbox{\hyperlink{structponto}{ponto}} p2, \mbox{\hyperlink{structponto}{ponto}} p3)
+\begin{DoxyCompactList}\small\item\em Calcula o perímetro de um triângulo a partir dos vértices. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__perimetros_ga15949d3fba2683ed8f625ae5d8ed2669}{perimetro\+\_\+circulo}} (double raio)
+\begin{DoxyCompactList}\small\item\em Calcula o perímetro (comprimento) de um círculo. \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{group__vetores_ga0dc06d904c0ea34e5a00fd5261534272}{new\+\_\+element}} (double value)
+\begin{DoxyCompactList}\small\item\em Aloca dinamicamente um novo nó para um vetor dinâmico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga4ea71e3b561c5420f359ac44053f58e7}{insert\+\_\+first}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l, struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{group__vetores_ga0dc06d904c0ea34e5a00fd5261534272}{new\+\_\+element}})
+\begin{DoxyCompactList}\small\item\em Insere um elemento no início de um vetor dinâmico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga83a8baef89f4c53da2177aa4292340ef}{insert\+\_\+last}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l, struct \mbox{\hyperlink{structelement}{element}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{group__vetores_ga0dc06d904c0ea34e5a00fd5261534272}{new\+\_\+element}})
+\begin{DoxyCompactList}\small\item\em Insere um elemento no final de um vetor dinâmico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga846956be6c15bae062c7f5ef88d596c4}{remove\+\_\+first}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Remove o primeiro elemento de um vetor dinâmico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_gaf916612f39775a8d95015f99a43fdd9b}{remove\+\_\+last}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Remove o último elemento de um vetor dinâmico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga32f897fca53d388cb80114f74d5b77b6}{remove\+\_\+by\+\_\+value}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l, double value)
+\begin{DoxyCompactList}\small\item\em Remove o primeiro elemento que possui o valor informado. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga6d7516027477ae46b2dc30e58695590a}{remove\+\_\+by\+\_\+index}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l, int index)
+\begin{DoxyCompactList}\small\item\em Remove o elemento que está em uma determinada posição. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga1b9927746fa5be2ece33ae7e3cb27031}{free\+\_\+vetor}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Libera toda a memória ocupada por um vetor dinâmico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__vetores_ga197c8fa1db148ef0c050fb91cba35add}{print\+\_\+vetor}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Imprime na tela os elementos de um vetor dinâmico. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__operacoes_ga643c7930eb0b22d233ebcea23b151485}{norma}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}v)
+\begin{DoxyCompactList}\small\item\em Calcula a norma (módulo) de um vetor. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__operacoes_ga252aa8fc3720a996bff0724bb5b89db8}{prodint}} (struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}v, struct \mbox{\hyperlink{structvetor}{vetor}} \texorpdfstring{$\ast$}{*}u)
+\begin{DoxyCompactList}\small\item\em Calcula o produto interno (escalar) entre dois vetores. \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{group__poligonos_gae80a3d61f778cfd2bf456fdbeb1cf4b9}{new\+\_\+element\+\_\+ponto}} (\mbox{\hyperlink{structponto}{ponto}} p)
+\begin{DoxyCompactList}\small\item\em Aloca dinamicamente um novo nó para uma lista de pontos. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__poligonos_gae8e690f8567265381b88877987ea0c73}{insert\+\_\+last\+\_\+ponto}} (struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}l, struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}} \texorpdfstring{$\ast$}{*}novo)
+\begin{DoxyCompactList}\small\item\em Insere um nó no final de uma lista de pontos. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__poligonos_gaa9b26593feaee07b9849479199e3ee06}{free\+\_\+vetor\+\_\+pontos}} (struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Libera toda a memória ocupada por uma lista de pontos. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__poligonos_ga6fc77311103ea615b007974ae6e3fdba}{print\+\_\+vetor\+\_\+pontos}} (struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Imprime na tela os pontos de uma lista. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__poligonos_ga7a0f9ca54f6077ef10abdba0b61fa7ee}{area\+\_\+poligono\+\_\+covexo}} (struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Calcula a área de um polígono a partir de uma lista de vértices. \end{DoxyCompactList}\end{DoxyCompactItemize}

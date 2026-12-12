@@ -1,0 +1,110 @@
+\doxysection{geometrylib.\+h}
+\hypertarget{geometrylib_8h_source}{}\label{geometrylib_8h_source}\mbox{\hyperlink{geometrylib_8h}{Ir para a documentação deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00033\ \textcolor{preprocessor}{\#ifndef\ GEOMETRYLIB\_H}}
+\DoxyCodeLine{00034\ \textcolor{preprocessor}{\#define\ GEOMETRYLIB\_H}}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00037\ \textcolor{preprocessor}{\#define\ PI\ 3.14159265358979323846}}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00054\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct}}
+\DoxyCodeLine{00055\ \{}
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{structponto_a43d7f1fa71e6a8dfc98df693bcbc557a}{x}};\ }
+\DoxyCodeLine{00057\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{structponto_ab72f04ad0f7f1aaa61ba1d0977d72893}{y}};\ }
+\DoxyCodeLine{00058\ \}\ \mbox{\hyperlink{structponto}{ponto}};}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00065\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structelement}{element}}}
+\DoxyCodeLine{00066\ \{}
+\DoxyCodeLine{00067\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{structelement_a68937164f3628ce1ea9266ebda3375b7}{value}};\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00068\ \ \ \ \ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structelement}{element}}\ *\mbox{\hyperlink{structelement_aaafe0042496c2573c14b8f5c6be41edb}{next}};\ }
+\DoxyCodeLine{00069\ \};}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00074\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structvetor}{vetor}}}
+\DoxyCodeLine{00075\ \{}
+\DoxyCodeLine{00076\ \ \ \ \ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structelement}{element}}\ *\mbox{\hyperlink{structvetor_afbb15594e9805bf15ebc55cc8d1af074}{first}};\ }
+\DoxyCodeLine{00077\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{structvetor_aa851e159e28d9b7a0ac99f012b7767f8}{n}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00078\ \};}
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00083\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structelement__ponto}{element\_ponto}}}
+\DoxyCodeLine{00084\ \{}
+\DoxyCodeLine{00085\ \ \ \ \ \mbox{\hyperlink{structponto}{ponto}}\ \mbox{\hyperlink{structelement__ponto_ae87f62472717658f44561358ccb97448}{p}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00086\ \ \ \ \ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structelement__ponto}{element\_ponto}}\ *\mbox{\hyperlink{structelement__ponto_a9b17455b77c01980bb45d9cc87ee9543}{next}};\ }
+\DoxyCodeLine{00087\ \};}
+\DoxyCodeLine{00088\ }
+\DoxyCodeLine{00092\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structvetor__pontos}{vetor\_pontos}}}
+\DoxyCodeLine{00093\ \{}
+\DoxyCodeLine{00094\ \ \ \ \ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structelement__ponto}{element\_ponto}}\ *\mbox{\hyperlink{structvetor__pontos_af5446744ddc950dc8ba302e57936101e}{first}};\ }
+\DoxyCodeLine{00095\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{structvetor__pontos_aeafc0adda5b38c4ea9bfc1a5be7f47c6}{n}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00096\ \};}
+\DoxyCodeLine{00097\ }
+ \textcolor{comment}{/* fim do grupo estruturas */}\DoxyCodeLine{00099\ }
+\DoxyCodeLine{00100\ }
+\DoxyCodeLine{00113\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{group__pontos_ga823b5f09570ebcb3b3502b39fdff01d7}{distancia}}\ (\mbox{\hyperlink{structponto}{ponto}}\ p1,\ \mbox{\hyperlink{structponto}{ponto}}\ p2);}
+\DoxyCodeLine{00114\ }
+\DoxyCodeLine{00121\ \mbox{\hyperlink{structponto}{ponto}}\ \mbox{\hyperlink{group__pontos_gaedbca440cddf8b5a60b8e3df258de546}{ponto\_medio}}\ (\mbox{\hyperlink{structponto}{ponto}}\ p1,\ \mbox{\hyperlink{structponto}{ponto}}\ p2);}
+\DoxyCodeLine{00122\ }
+ \textcolor{comment}{/* fim do grupo pontos */}\DoxyCodeLine{00124\ }
+\DoxyCodeLine{00125\ }
+\DoxyCodeLine{00137\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{group__angulos_gae675051fb18c513af9bc7c6f2e5eaba3}{graus\_para\_rad}}\ (\textcolor{keywordtype}{double}\ graus);}
+\DoxyCodeLine{00138\ }
+\DoxyCodeLine{00144\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{group__angulos_ga40d92853138bf0cc80fb5603fb855a87}{rad\_para\_graus}}\ (\textcolor{keywordtype}{double}\ rad);}
+\DoxyCodeLine{00145\ }
+ \textcolor{comment}{/* fim do grupo angulos */}\DoxyCodeLine{00147\ }
+\DoxyCodeLine{00148\ }
+\DoxyCodeLine{00161\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{group__areas_ga1fdc9b4e740a00a5c6a5feaa121c8285}{area\_retangulo}}\ (\textcolor{keywordtype}{double}\ base,\ \textcolor{keywordtype}{double}\ altura);}
+\DoxyCodeLine{00162\ }
+\DoxyCodeLine{00169\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{group__areas_gacf70cb4950921eff673601fef0983be9}{area\_triangulo}}\ (\textcolor{keywordtype}{double}\ base,\ \textcolor{keywordtype}{double}\ altura);}
+\DoxyCodeLine{00170\ }
+\DoxyCodeLine{00176\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{group__areas_gacf29cc4fa696e5819a765bc973c85e34}{area\_circulo}}\ (\textcolor{keywordtype}{double}\ raio);}
+\DoxyCodeLine{00177\ }
+ \textcolor{comment}{/* fim do grupo areas */}\DoxyCodeLine{00179\ }
+\DoxyCodeLine{00180\ }
+\DoxyCodeLine{00193\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{group__perimetros_ga83e385691fc77feadc761f9047cd2d9f}{perimetro\_retangulo}}\ (\textcolor{keywordtype}{double}\ base,\ \textcolor{keywordtype}{double}\ altura);}
+\DoxyCodeLine{00194\ }
+\DoxyCodeLine{00203\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{group__perimetros_gac0cf878ff69f65ed8ff9fd1efe1b716c}{perimetro\_triangulo}}\ (\mbox{\hyperlink{structponto}{ponto}}\ p1,\ \mbox{\hyperlink{structponto}{ponto}}\ p2,\ \mbox{\hyperlink{structponto}{ponto}}\ p3);}
+\DoxyCodeLine{00204\ }
+\DoxyCodeLine{00210\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{group__perimetros_ga15949d3fba2683ed8f625ae5d8ed2669}{perimetro\_circulo}}\ (\textcolor{keywordtype}{double}\ raio);}
+\DoxyCodeLine{00211\ }
+ \textcolor{comment}{/* fim do grupo perimetros */}\DoxyCodeLine{00213\ }
+\DoxyCodeLine{00214\ }
+\DoxyCodeLine{00228\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structelement}{element}}\ *\mbox{\hyperlink{group__vetores_ga0dc06d904c0ea34e5a00fd5261534272}{new\_element}}\ (\textcolor{keywordtype}{double}\ \mbox{\hyperlink{structelement_a68937164f3628ce1ea9266ebda3375b7}{value}});}
+\DoxyCodeLine{00229\ }
+\DoxyCodeLine{00235\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{group__vetores_ga4ea71e3b561c5420f359ac44053f58e7}{insert\_first}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor}{vetor}}\ *l,\ \textcolor{keyword}{struct}\ \mbox{\hyperlink{structelement}{element}}\ *\mbox{\hyperlink{group__vetores_ga0dc06d904c0ea34e5a00fd5261534272}{new\_element}});}
+\DoxyCodeLine{00236\ }
+\DoxyCodeLine{00242\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{group__vetores_ga83a8baef89f4c53da2177aa4292340ef}{insert\_last}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor}{vetor}}\ *l,\ \textcolor{keyword}{struct}\ \mbox{\hyperlink{structelement}{element}}\ *\mbox{\hyperlink{group__vetores_ga0dc06d904c0ea34e5a00fd5261534272}{new\_element}});}
+\DoxyCodeLine{00243\ }
+\DoxyCodeLine{00248\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{group__vetores_ga846956be6c15bae062c7f5ef88d596c4}{remove\_first}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor}{vetor}}\ *l);}
+\DoxyCodeLine{00249\ }
+\DoxyCodeLine{00254\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{group__vetores_gaf916612f39775a8d95015f99a43fdd9b}{remove\_last}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor}{vetor}}\ *l);}
+\DoxyCodeLine{00255\ }
+\DoxyCodeLine{00261\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{group__vetores_ga32f897fca53d388cb80114f74d5b77b6}{remove\_by\_value}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor}{vetor}}\ *l,\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{structelement_a68937164f3628ce1ea9266ebda3375b7}{value}});}
+\DoxyCodeLine{00262\ }
+\DoxyCodeLine{00269\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{group__vetores_ga6d7516027477ae46b2dc30e58695590a}{remove\_by\_index}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor}{vetor}}\ *l,\ \textcolor{keywordtype}{int}\ index);}
+\DoxyCodeLine{00270\ }
+\DoxyCodeLine{00275\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{group__vetores_ga1b9927746fa5be2ece33ae7e3cb27031}{free\_vetor}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor}{vetor}}\ *l);}
+\DoxyCodeLine{00276\ }
+\DoxyCodeLine{00281\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{group__vetores_ga197c8fa1db148ef0c050fb91cba35add}{print\_vetor}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor}{vetor}}\ *l);}
+\DoxyCodeLine{00282\ }
+ \textcolor{comment}{/* fim do grupo vetores */}\DoxyCodeLine{00284\ }
+\DoxyCodeLine{00285\ }
+\DoxyCodeLine{00298\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{group__operacoes_ga643c7930eb0b22d233ebcea23b151485}{norma}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor}{vetor}}\ *v);}
+\DoxyCodeLine{00299\ }
+\DoxyCodeLine{00308\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{group__operacoes_ga252aa8fc3720a996bff0724bb5b89db8}{prodint}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor}{vetor}}\ *v,\ \textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor}{vetor}}\ *u);}
+\DoxyCodeLine{00309\ }
+ \textcolor{comment}{/* fim do grupo operacoes */}\DoxyCodeLine{00311\ }
+\DoxyCodeLine{00312\ }
+\DoxyCodeLine{00326\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structelement__ponto}{element\_ponto}}\ *\mbox{\hyperlink{group__poligonos_gae80a3d61f778cfd2bf456fdbeb1cf4b9}{new\_element\_ponto}}\ (\mbox{\hyperlink{structponto}{ponto}}\ \mbox{\hyperlink{structelement__ponto_ae87f62472717658f44561358ccb97448}{p}});}
+\DoxyCodeLine{00327\ }
+\DoxyCodeLine{00333\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{group__poligonos_gae8e690f8567265381b88877987ea0c73}{insert\_last\_ponto}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor__pontos}{vetor\_pontos}}\ *l,\ \textcolor{keyword}{struct}\ \mbox{\hyperlink{structelement__ponto}{element\_ponto}}\ *novo);}
+\DoxyCodeLine{00334\ }
+\DoxyCodeLine{00339\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{group__poligonos_gaa9b26593feaee07b9849479199e3ee06}{free\_vetor\_pontos}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor__pontos}{vetor\_pontos}}\ *l);}
+\DoxyCodeLine{00340\ }
+\DoxyCodeLine{00345\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{group__poligonos_ga6fc77311103ea615b007974ae6e3fdba}{print\_vetor\_pontos}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor__pontos}{vetor\_pontos}}\ *l);}
+\DoxyCodeLine{00346\ }
+\DoxyCodeLine{00360\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{group__poligonos_ga7a0f9ca54f6077ef10abdba0b61fa7ee}{area\_poligono\_covexo}}\ (\textcolor{keyword}{struct}\ \mbox{\hyperlink{structvetor__pontos}{vetor\_pontos}}\ *l);}
+\DoxyCodeLine{00361\ }
+ \textcolor{comment}{/* fim do grupo poligonos */}\DoxyCodeLine{00363\ }
+\DoxyCodeLine{00364\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ GEOMETRYLIB\_H\ */}\textcolor{preprocessor}{}}
+
+\end{DoxyCode}

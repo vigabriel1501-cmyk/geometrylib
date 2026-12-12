@@ -1,0 +1,60 @@
+\chapter{Geometrylib}
+\hypertarget{index}{}\label{index}\index{Geometrylib@{Geometrylib}}
+\label{index_md_README}%
+\Hypertarget{index_md_README}%
+ Biblioteca criada comoo projeto final da diciplina de Programação avançada com o objetivo de implementação de funções de geometria.\hypertarget{index_autotoc_md1}{}\doxysection{\texorpdfstring{Como Compilar}{Como Compilar}}\label{index_autotoc_md1}
+inclua o cabeçalho \textquotesingle{}\doxylink{geometrylib_8h}{geometrylib.\+h}\textquotesingle{} no seu código e compile linkando a biblioteca \textquotesingle{}math.\+h\textquotesingle{} com o -\/lm.\hypertarget{index_autotoc_md2}{}\doxysubsection{\texorpdfstring{Disposição geral e Funções da biblioteca\+:}{Disposição geral e Funções da biblioteca:}}\label{index_autotoc_md2}
+\hypertarget{index_autotoc_md3}{}\doxysubsection{\texorpdfstring{Estruturas\+:}{Estruturas:}}\label{index_autotoc_md3}
+
+\begin{DoxyItemize}
+\item estrutura ponto\+: implementa o par ordenado de um plano cartesiano 2D
+\item estrutura element\+: implementa um elemento dinamicamente alocado que faz parte de uma lista encadeada
+\item estrutura vetor\+: implementa um tipo de vetor dinamico
+\end{DoxyItemize}\hypertarget{index_autotoc_md4}{}\doxysubsection{\texorpdfstring{Pontos}{Pontos}}\label{index_autotoc_md4}
+
+\begin{DoxyItemize}
+\item função distancia\+: calcula a distância entre dois pontos
+\item função ponto\+\_\+medio\+: calcula o ponto médio entre dois pontos
+\end{DoxyItemize}\hypertarget{index_autotoc_md5}{}\doxysubsection{\texorpdfstring{Ângulos}{Ângulos}}\label{index_autotoc_md5}
+
+\begin{DoxyItemize}
+\item função graus\+\_\+para\+\_\+rad\+: converte um ângulo de graus para radianos
+\item função rad\+\_\+para\+\_\+graus\+: converte um ângulo de radianos para graus
+\end{DoxyItemize}\hypertarget{index_autotoc_md6}{}\doxysubsection{\texorpdfstring{Áreas}{Áreas}}\label{index_autotoc_md6}
+
+\begin{DoxyItemize}
+\item função area\+\_\+retangulo\+: calcula a área de um retângulo a partir da base e da altura
+\item função area\+\_\+triangulo\+: calcula a área de um triângulo a partir da base e da altura
+\item função area\+\_\+circulo\+: calcula a área de um círculo a partir do raio
+\end{DoxyItemize}\hypertarget{index_autotoc_md7}{}\doxysubsection{\texorpdfstring{Perímetros}{Perímetros}}\label{index_autotoc_md7}
+
+\begin{DoxyItemize}
+\item função perimetro\+\_\+retangulo\+: calcula o perímetro de um retângulo
+\item função perimetro\+\_\+triangulo\+: calcula o perímetro de um triângulo a partir dos três vértices
+\item função perimetro\+\_\+circulo\+: calcula o perímetro de um círculo a partir do raio
+\end{DoxyItemize}\hypertarget{index_autotoc_md8}{}\doxysubsection{\texorpdfstring{Vetores dinâmicos}{Vetores dinâmicos}}\label{index_autotoc_md8}
+
+\begin{DoxyItemize}
+\item função new\+\_\+element\+: aloca dinamicamente um novo nó para um vetor dinâmico
+\item função insert\+\_\+first\+: insere um elemento no início de um vetor dinâmico
+\item função insert\+\_\+last\+: insere um elemento no final de um vetor dinâmico
+\item função remove\+\_\+first\+: remove o primeiro elemento de um vetor dinâmico
+\item função remove\+\_\+last\+: remove o último elemento de um vetor dinâmico
+\item função remove\+\_\+by\+\_\+value\+: remove o primeiro elemento que possui o valor informado
+\item função remove\+\_\+by\+\_\+index\+: remove o elemento de uma determinada posição
+\item função free\+\_\+vetor\+: libera a memória ocupada por um vetor dinâmico
+\item função print\+\_\+vetor\+: imprime os elementos de um vetor dinâmico
+\end{DoxyItemize}\hypertarget{index_autotoc_md9}{}\doxysubsection{\texorpdfstring{Operações com vetores}{Operações com vetores}}\label{index_autotoc_md9}
+
+\begin{DoxyItemize}
+\item função norma\+: calcula a norma (módulo) de um vetor
+\item função prodint\+: calcula o produto interno entre dois vetores (retorna NAN se forem inválidos)
+\end{DoxyItemize}\hypertarget{index_autotoc_md10}{}\doxysubsection{\texorpdfstring{Polígonos}{Polígonos}}\label{index_autotoc_md10}
+
+\begin{DoxyItemize}
+\item função new\+\_\+element\+\_\+ponto\+: aloca dinamicamente um novo nó para uma lista de pontos
+\item função insert\+\_\+last\+\_\+ponto\+: insere um ponto no final de uma lista de pontos
+\item função free\+\_\+vetor\+\_\+pontos\+: libera a memória ocupada por uma lista de pontos
+\item função print\+\_\+vetor\+\_\+pontos\+: imprime os pontos de uma lista
+\item função area\+\_\+poligono\+\_\+covexo\+: calcula a área de um polígono a partir de uma lista de pontos ordenados 
+\end{DoxyItemize}

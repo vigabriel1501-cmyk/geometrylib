@@ -1,0 +1,119 @@
+\doxysection{Polígonos}
+\hypertarget{group__poligonos}{}\label{group__poligonos}\index{Polígonos@{Polígonos}}
+
+
+Funções que trabalham com listas encadeadas de pontos.  
+
+
+\doxysubsubsection*{Funções}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{group__poligonos_gae80a3d61f778cfd2bf456fdbeb1cf4b9}{new\+\_\+element\+\_\+ponto}} (\mbox{\hyperlink{structponto}{ponto}} p)
+\begin{DoxyCompactList}\small\item\em Aloca dinamicamente um novo nó para uma lista de pontos. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__poligonos_gae8e690f8567265381b88877987ea0c73}{insert\+\_\+last\+\_\+ponto}} (struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}l, struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}} \texorpdfstring{$\ast$}{*}novo)
+\begin{DoxyCompactList}\small\item\em Insere um nó no final de uma lista de pontos. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__poligonos_gaa9b26593feaee07b9849479199e3ee06}{free\+\_\+vetor\+\_\+pontos}} (struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Libera toda a memória ocupada por uma lista de pontos. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__poligonos_ga6fc77311103ea615b007974ae6e3fdba}{print\+\_\+vetor\+\_\+pontos}} (struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Imprime na tela os pontos de uma lista. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{group__poligonos_ga7a0f9ca54f6077ef10abdba0b61fa7ee}{area\+\_\+poligono\+\_\+covexo}} (struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}l)
+\begin{DoxyCompactList}\small\item\em Calcula a área de um polígono a partir de uma lista de vértices. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrição detalhada}
+Funções que trabalham com listas encadeadas de pontos. 
+
+
+
+\doxysubsection{Documentação das funções}
+\Hypertarget{group__poligonos_ga7a0f9ca54f6077ef10abdba0b61fa7ee}\label{group__poligonos_ga7a0f9ca54f6077ef10abdba0b61fa7ee} 
+\index{Polígonos@{Polígonos}!area\_poligono\_covexo@{area\_poligono\_covexo}}
+\index{area\_poligono\_covexo@{area\_poligono\_covexo}!Polígonos@{Polígonos}}
+\doxysubsubsection{\texorpdfstring{area\_poligono\_covexo()}{area\_poligono\_covexo()}}
+{\footnotesize\ttfamily double area\+\_\+poligono\+\_\+covexo (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+Calcula a área de um polígono a partir de uma lista de vértices. 
+
+Usa a fórmula do cadarço (Shoelace / fórmula de Gauss) sobre os pontos da lista, na ordem em que aparecem.
+
+\begin{DoxyWarning}{Aviso}
+Os pontos devem estar {\bfseries{ordenados}} (no sentido horário ou anti-\/horário), formando o contorno do polígono. Com pontos fora de ordem o resultado será incorreto.
+\end{DoxyWarning}
+
+\begin{DoxyParams}{Parâmetros}
+{\em l} & Ponteiro para a lista encadeada de pontos (vértices). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Área do polígono (valor não negativo). 
+\end{DoxyReturn}
+\Hypertarget{group__poligonos_gaa9b26593feaee07b9849479199e3ee06}\label{group__poligonos_gaa9b26593feaee07b9849479199e3ee06} 
+\index{Polígonos@{Polígonos}!free\_vetor\_pontos@{free\_vetor\_pontos}}
+\index{free\_vetor\_pontos@{free\_vetor\_pontos}!Polígonos@{Polígonos}}
+\doxysubsubsection{\texorpdfstring{free\_vetor\_pontos()}{free\_vetor\_pontos()}}
+{\footnotesize\ttfamily void free\+\_\+vetor\+\_\+pontos (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+Libera toda a memória ocupada por uma lista de pontos. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em l} & Ponteiro para a lista de pontos. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__poligonos_gae8e690f8567265381b88877987ea0c73}\label{group__poligonos_gae8e690f8567265381b88877987ea0c73} 
+\index{Polígonos@{Polígonos}!insert\_last\_ponto@{insert\_last\_ponto}}
+\index{insert\_last\_ponto@{insert\_last\_ponto}!Polígonos@{Polígonos}}
+\doxysubsubsection{\texorpdfstring{insert\_last\_ponto()}{insert\_last\_ponto()}}
+{\footnotesize\ttfamily void insert\+\_\+last\+\_\+ponto (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}}]{l,  }\item[{struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}} \texorpdfstring{$\ast$}{*}}]{novo }\end{DoxyParamCaption})}
+
+
+
+Insere um nó no final de uma lista de pontos. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em l} & Ponteiro para a lista de pontos. \\
+\hline
+{\em novo} & Nó (criado por \doxylink{group__poligonos_gae80a3d61f778cfd2bf456fdbeb1cf4b9}{new\+\_\+element\+\_\+ponto()}) que será inserido. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group__poligonos_gae80a3d61f778cfd2bf456fdbeb1cf4b9}\label{group__poligonos_gae80a3d61f778cfd2bf456fdbeb1cf4b9} 
+\index{Polígonos@{Polígonos}!new\_element\_ponto@{new\_element\_ponto}}
+\index{new\_element\_ponto@{new\_element\_ponto}!Polígonos@{Polígonos}}
+\doxysubsubsection{\texorpdfstring{new\_element\_ponto()}{new\_element\_ponto()}}
+{\footnotesize\ttfamily struct \mbox{\hyperlink{structelement__ponto}{element\+\_\+ponto}} \texorpdfstring{$\ast$}{*} new\+\_\+element\+\_\+ponto (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structponto}{ponto}}}]{p }\end{DoxyParamCaption})}
+
+
+
+Aloca dinamicamente um novo nó para uma lista de pontos. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em p} & Ponto que será guardado no nó. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Ponteiro para o novo nó, com {\ttfamily next} igual a NULL. 
+\end{DoxyReturn}
+\begin{DoxyNote}{Nota}
+O nó deve ser inserido com \doxylink{group__poligonos_gae8e690f8567265381b88877987ea0c73}{insert\+\_\+last\+\_\+ponto()} e liberado depois com \doxylink{group__poligonos_gaa9b26593feaee07b9849479199e3ee06}{free\+\_\+vetor\+\_\+pontos()}. 
+\end{DoxyNote}
+\Hypertarget{group__poligonos_ga6fc77311103ea615b007974ae6e3fdba}\label{group__poligonos_ga6fc77311103ea615b007974ae6e3fdba} 
+\index{Polígonos@{Polígonos}!print\_vetor\_pontos@{print\_vetor\_pontos}}
+\index{print\_vetor\_pontos@{print\_vetor\_pontos}!Polígonos@{Polígonos}}
+\doxysubsubsection{\texorpdfstring{print\_vetor\_pontos()}{print\_vetor\_pontos()}}
+{\footnotesize\ttfamily void print\+\_\+vetor\+\_\+pontos (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structvetor__pontos}{vetor\+\_\+pontos}} \texorpdfstring{$\ast$}{*}}]{l }\end{DoxyParamCaption})}
+
+
+
+Imprime na tela os pontos de uma lista. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em l} & Ponteiro para a lista de pontos. \\
+\hline
+\end{DoxyParams}

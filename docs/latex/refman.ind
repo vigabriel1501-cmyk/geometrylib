@@ -1,0 +1,168 @@
+\begin{theindex}
+
+  \item {area\_circulo}
+    \subitem {Áreas}, \hyperpage{12}
+  \item {area\_poligono\_covexo}
+    \subitem {Polígonos}, \hyperpage{19}
+  \item {area\_retangulo}
+    \subitem {Áreas}, \hyperpage{12}
+  \item {area\_triangulo}
+    \subitem {Áreas}, \hyperpage{12}
+
+  \indexspace
+
+  \item {distancia}
+    \subitem {Pontos}, \hyperpage{10}
+
+  \indexspace
+
+  \item {element}, \hyperpage{23}
+    \subitem {next}, \hyperpage{23}
+    \subitem {value}, \hyperpage{23}
+  \item {element\_ponto}, \hyperpage{24}
+    \subitem {next}, \hyperpage{24}
+    \subitem {p}, \hyperpage{24}
+  \item {Estruturas de dados}, \hyperpage{9}
+
+  \indexspace
+
+  \item {first}
+    \subitem {vetor}, \hyperpage{26}
+    \subitem {vetor\_pontos}, \hyperpage{27}
+  \item {free\_vetor}
+    \subitem {Vetores dinâmicos}, \hyperpage{15}
+  \item {free\_vetor\_pontos}
+    \subitem {Polígonos}, \hyperpage{20}
+
+  \indexspace
+
+  \item {Geometrylib}, \hyperpage{1}
+  \item {geometrylib.c}, \hyperpage{29}
+  \item {geometrylib.h}, \hyperpage{30}
+    \subitem {PI}, \hyperpage{33}
+  \item {graus\_para\_rad}
+    \subitem {Ângulos}, \hyperpage{11}
+
+  \indexspace
+
+  \item {insert\_first}
+    \subitem {Vetores dinâmicos}, \hyperpage{15}
+  \item {insert\_last}
+    \subitem {Vetores dinâmicos}, \hyperpage{16}
+  \item {insert\_last\_ponto}
+    \subitem {Polígonos}, \hyperpage{20}
+
+  \indexspace
+
+  \item {n}
+    \subitem {vetor}, \hyperpage{26}
+    \subitem {vetor\_pontos}, \hyperpage{27}
+  \item {new\_element}
+    \subitem {Vetores dinâmicos}, \hyperpage{16}
+  \item {new\_element\_ponto}
+    \subitem {Polígonos}, \hyperpage{20}
+  \item {next}
+    \subitem {element}, \hyperpage{23}
+    \subitem {element\_ponto}, \hyperpage{24}
+  \item {norma}
+    \subitem {Operações com vetores}, \hyperpage{18}
+
+  \indexspace
+
+  \item {Operações com vetores}, \hyperpage{18}
+    \subitem {norma}, \hyperpage{18}
+    \subitem {prodint}, \hyperpage{18}
+
+  \indexspace
+
+  \item {p}
+    \subitem {element\_ponto}, \hyperpage{24}
+  \item {perimetro\_circulo}
+    \subitem {Perímetros}, \hyperpage{13}
+  \item {perimetro\_retangulo}
+    \subitem {Perímetros}, \hyperpage{14}
+  \item {perimetro\_triangulo}
+    \subitem {Perímetros}, \hyperpage{14}
+  \item {Perímetros}, \hyperpage{13}
+    \subitem {perimetro\_circulo}, \hyperpage{13}
+    \subitem {perimetro\_retangulo}, \hyperpage{14}
+    \subitem {perimetro\_triangulo}, \hyperpage{14}
+  \item {PI}
+    \subitem {geometrylib.h}, \hyperpage{33}
+  \item {Polígonos}, \hyperpage{19}
+    \subitem {area\_poligono\_covexo}, \hyperpage{19}
+    \subitem {free\_vetor\_pontos}, \hyperpage{20}
+    \subitem {insert\_last\_ponto}, \hyperpage{20}
+    \subitem {new\_element\_ponto}, \hyperpage{20}
+    \subitem {print\_vetor\_pontos}, \hyperpage{21}
+  \item {ponto}, \hyperpage{25}
+    \subitem {x}, \hyperpage{25}
+    \subitem {y}, \hyperpage{25}
+  \item {ponto\_medio}
+    \subitem {Pontos}, \hyperpage{10}
+  \item {Pontos}, \hyperpage{9}
+    \subitem {distancia}, \hyperpage{10}
+    \subitem {ponto\_medio}, \hyperpage{10}
+  \item {print\_vetor}
+    \subitem {Vetores dinâmicos}, \hyperpage{16}
+  \item {print\_vetor\_pontos}
+    \subitem {Polígonos}, \hyperpage{21}
+  \item {prodint}
+    \subitem {Operações com vetores}, \hyperpage{18}
+
+  \indexspace
+
+  \item {rad\_para\_graus}
+    \subitem {Ângulos}, \hyperpage{11}
+  \item {README.md}, \hyperpage{34}
+  \item {remove\_by\_index}
+    \subitem {Vetores dinâmicos}, \hyperpage{17}
+  \item {remove\_by\_value}
+    \subitem {Vetores dinâmicos}, \hyperpage{17}
+  \item {remove\_first}
+    \subitem {Vetores dinâmicos}, \hyperpage{17}
+  \item {remove\_last}
+    \subitem {Vetores dinâmicos}, \hyperpage{17}
+
+  \indexspace
+
+  \item {value}
+    \subitem {element}, \hyperpage{23}
+  \item {vetor}, \hyperpage{26}
+    \subitem {first}, \hyperpage{26}
+    \subitem {n}, \hyperpage{26}
+  \item {vetor\_pontos}, \hyperpage{27}
+    \subitem {first}, \hyperpage{27}
+    \subitem {n}, \hyperpage{27}
+  \item {Vetores dinâmicos}, \hyperpage{14}
+    \subitem {free\_vetor}, \hyperpage{15}
+    \subitem {insert\_first}, \hyperpage{15}
+    \subitem {insert\_last}, \hyperpage{16}
+    \subitem {new\_element}, \hyperpage{16}
+    \subitem {print\_vetor}, \hyperpage{16}
+    \subitem {remove\_by\_index}, \hyperpage{17}
+    \subitem {remove\_by\_value}, \hyperpage{17}
+    \subitem {remove\_first}, \hyperpage{17}
+    \subitem {remove\_last}, \hyperpage{17}
+
+  \indexspace
+
+  \item {x}
+    \subitem {ponto}, \hyperpage{25}
+
+  \indexspace
+
+  \item {y}
+    \subitem {ponto}, \hyperpage{25}
+
+  \indexspace
+
+  \item {Áreas}, \hyperpage{11}
+    \subitem {area\_circulo}, \hyperpage{12}
+    \subitem {area\_retangulo}, \hyperpage{12}
+    \subitem {area\_triangulo}, \hyperpage{12}
+  \item {Ângulos}, \hyperpage{10}
+    \subitem {graus\_para\_rad}, \hyperpage{11}
+    \subitem {rad\_para\_graus}, \hyperpage{11}
+
+\end{theindex}
