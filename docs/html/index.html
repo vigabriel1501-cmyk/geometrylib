@@ -74,6 +74,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_README"></a> Biblioteca criada comoo projeto final da diciplina de Programação avançada com o objetivo de implementação de funções de geometria.</p>
+<p><b>Documentação completa:</b> <a href="https://vigabriel1501-cmyk.github.io/geometrylib/">https://vigabriel1501-cmyk.github.io/geometrylib/</a></p>
 <h1><a class="anchor" id="autotoc_md1"></a>
 Como Compilar</h1>
 <p>inclua o cabeçalho '<a class="el" href="geometrylib_8h.html" title="Biblioteca de geometria em C.">geometrylib.h</a>' no seu código e compile linkando a biblioteca 'math.h' com o -lm.</p>
@@ -138,9 +139,84 @@ Polígonos</h2>
 <li>função insert_last_ponto: insere um ponto no final de uma lista de pontos</li>
 <li>função free_vetor_pontos: libera a memória ocupada por uma lista de pontos</li>
 <li>função print_vetor_pontos: imprime os pontos de uma lista</li>
-<li>função area_poligono_covexo: calcula a área de um polígono a partir de uma lista de pontos ordenados </li>
+<li>função area_poligono_covexo: calcula a área de um polígono a partir de uma lista de pontos ordenados</li>
 </ul>
-</div></div><!-- PageDoc -->
+<hr  />
+<h1><a class="anchor" id="autotoc_md12"></a>
+Exemplo de Aplicação Real: Levantamento Topográfico de Terreno</h1>
+<h2><a class="anchor" id="autotoc_md13"></a>
+O Problema</h2>
+<p>Um engenheiro precisa fazer o levantamento inicial de um terreno rural de formato irregular (pentágono convexo) cujos vértices foram mapeados por coordenadas GPS em metros no plano cartesiano: $A(0, 0)$, $B(60, 0)$, $C(80, 40)$, $D(40, 70)$ e $E(0, 50)$.</p>
+<p>Para elaborar o projeto inicial do lote, ele precisa calcular:</p><ol type="1">
+<li><b>A área total do terreno</b> a partir dos vértices ordenados (usando a fórmula do cadarço);</li>
+<li><b>Os pontos de referência e distâncias</b> para instalar um portão no ponto médio da frente do lote ($AB$) e medir a diagonal principal ($AC$).</li>
+</ol>
+<h2><a class="anchor" id="autotoc_md14"></a>
+Solução com a &lt;tt&gt;geometrylib&lt;/tt&gt;</h2>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;stdio.h&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="geometrylib_8h.html">geometrylib.h</a>&quot;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">int</span> main(<span class="keywordtype">void</span>)</div>
+<div class="line">{</div>
+<div class="line">    <span class="comment">/* 1. Coordenadas dos vértices do terreno em metros (ordem anti-horária) */</span></div>
+<div class="line">    <a class="code hl_struct" href="structponto.html">ponto</a> A = {0.0, 0.0};</div>
+<div class="line">    <a class="code hl_struct" href="structponto.html">ponto</a> B = {60.0, 0.0};</div>
+<div class="line">    <a class="code hl_struct" href="structponto.html">ponto</a> C = {80.0, 40.0};</div>
+<div class="line">    <a class="code hl_struct" href="structponto.html">ponto</a> D = {40.0, 70.0};</div>
+<div class="line">    <a class="code hl_struct" href="structponto.html">ponto</a> E = {0.0, 50.0};</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">struct </span><a class="code hl_struct" href="structvetor__pontos.html">vetor_pontos</a> terreno = {NULL, 0};</div>
+<div class="line">    <a class="code hl_function" href="group__poligonos.html#gae8e690f8567265381b88877987ea0c73">insert_last_ponto</a>(&amp;terreno, <a class="code hl_function" href="group__poligonos.html#gae80a3d61f778cfd2bf456fdbeb1cf4b9">new_element_ponto</a>(A));</div>
+<div class="line">    <a class="code hl_function" href="group__poligonos.html#gae8e690f8567265381b88877987ea0c73">insert_last_ponto</a>(&amp;terreno, <a class="code hl_function" href="group__poligonos.html#gae80a3d61f778cfd2bf456fdbeb1cf4b9">new_element_ponto</a>(B));</div>
+<div class="line">    <a class="code hl_function" href="group__poligonos.html#gae8e690f8567265381b88877987ea0c73">insert_last_ponto</a>(&amp;terreno, <a class="code hl_function" href="group__poligonos.html#gae80a3d61f778cfd2bf456fdbeb1cf4b9">new_element_ponto</a>(C));</div>
+<div class="line">    <a class="code hl_function" href="group__poligonos.html#gae8e690f8567265381b88877987ea0c73">insert_last_ponto</a>(&amp;terreno, <a class="code hl_function" href="group__poligonos.html#gae80a3d61f778cfd2bf456fdbeb1cf4b9">new_element_ponto</a>(D));</div>
+<div class="line">    <a class="code hl_function" href="group__poligonos.html#gae8e690f8567265381b88877987ea0c73">insert_last_ponto</a>(&amp;terreno, <a class="code hl_function" href="group__poligonos.html#gae80a3d61f778cfd2bf456fdbeb1cf4b9">new_element_ponto</a>(E));</div>
+<div class="line"> </div>
+<div class="line">    printf(<span class="stringliteral">&quot;=== LEVANTAMENTO TOPOGRAFICO DO TERRENO ===\n&quot;</span>);</div>
+<div class="line">    printf(<span class="stringliteral">&quot;Vertices mapeados: &quot;</span>);</div>
+<div class="line">    <a class="code hl_function" href="group__poligonos.html#ga6fc77311103ea615b007974ae6e3fdba">print_vetor_pontos</a>(&amp;terreno);</div>
+<div class="line"> </div>
+<div class="line">    <span class="keywordtype">double</span> area_total = <a class="code hl_function" href="group__poligonos.html#ga7a0f9ca54f6077ef10abdba0b61fa7ee">area_poligono_covexo</a>(&amp;terreno);</div>
+<div class="line">    printf(<span class="stringliteral">&quot;Area total do lote: %.2lf m2\n\n&quot;</span>, area_total);</div>
+<div class="line"> </div>
+<div class="line">    <span class="comment">/* 2. Pontos de referência */</span></div>
+<div class="line">    <a class="code hl_struct" href="structponto.html">ponto</a> portao = <a class="code hl_function" href="group__pontos.html#gaedbca440cddf8b5a60b8e3df258de546">ponto_medio</a>(A, B);</div>
+<div class="line">    <span class="keywordtype">double</span> frente = <a class="code hl_function" href="group__pontos.html#ga823b5f09570ebcb3b3502b39fdff01d7">distancia</a>(A, B);</div>
+<div class="line">    <span class="keywordtype">double</span> diagonal = <a class="code hl_function" href="group__pontos.html#ga823b5f09570ebcb3b3502b39fdff01d7">distancia</a>(A, C);</div>
+<div class="line"> </div>
+<div class="line">    printf(<span class="stringliteral">&quot;=== PONTOS E MEDIDAS DE REFERENCIA ===\n&quot;</span>);</div>
+<div class="line">    printf(<span class="stringliteral">&quot;Comprimento da frente (AB): %.2lf m\n&quot;</span>, frente);</div>
+<div class="line">    printf(<span class="stringliteral">&quot;Localizacao central do portao: (%.2lf, %.2lf)\n&quot;</span>, portao.<a class="code hl_variable" href="structponto.html#a43d7f1fa71e6a8dfc98df693bcbc557a">x</a>, portao.<a class="code hl_variable" href="structponto.html#ab72f04ad0f7f1aaa61ba1d0977d72893">y</a>);</div>
+<div class="line">    printf(<span class="stringliteral">&quot;Diagonal principal (AC): %.2lf m\n&quot;</span>, diagonal);</div>
+<div class="line"> </div>
+<div class="line">    <span class="comment">/* Liberação da memória alocada */</span></div>
+<div class="line">    <a class="code hl_function" href="group__poligonos.html#gaa9b26593feaee07b9849479199e3ee06">free_vetor_pontos</a>(&amp;terreno);</div>
+<div class="line"> </div>
+<div class="line">    <span class="keywordflow">return</span> 0;</div>
+<div class="line">}</div>
+<div class="ttc" id="ageometrylib_8h_html"><div class="ttname"><a href="geometrylib_8h.html">geometrylib.h</a></div><div class="ttdoc">Biblioteca de geometria em C.</div></div>
+<div class="ttc" id="agroup__poligonos_html_ga6fc77311103ea615b007974ae6e3fdba"><div class="ttname"><a href="group__poligonos.html#ga6fc77311103ea615b007974ae6e3fdba">print_vetor_pontos</a></div><div class="ttdeci">void print_vetor_pontos(struct vetor_pontos *l)</div><div class="ttdoc">Imprime na tela os pontos de uma lista.</div><div class="ttdef"><b>Definição</b> geometrylib.c:462</div></div>
+<div class="ttc" id="agroup__poligonos_html_ga7a0f9ca54f6077ef10abdba0b61fa7ee"><div class="ttname"><a href="group__poligonos.html#ga7a0f9ca54f6077ef10abdba0b61fa7ee">area_poligono_covexo</a></div><div class="ttdeci">double area_poligono_covexo(struct vetor_pontos *l)</div><div class="ttdoc">Calcula a área de um polígono a partir de uma lista de vértices.</div><div class="ttdef"><b>Definição</b> geometrylib.c:482</div></div>
+<div class="ttc" id="agroup__poligonos_html_gaa9b26593feaee07b9849479199e3ee06"><div class="ttname"><a href="group__poligonos.html#gaa9b26593feaee07b9849479199e3ee06">free_vetor_pontos</a></div><div class="ttdeci">void free_vetor_pontos(struct vetor_pontos *l)</div><div class="ttdoc">Libera toda a memória ocupada por uma lista de pontos.</div><div class="ttdef"><b>Definição</b> geometrylib.c:440</div></div>
+<div class="ttc" id="agroup__poligonos_html_gae80a3d61f778cfd2bf456fdbeb1cf4b9"><div class="ttname"><a href="group__poligonos.html#gae80a3d61f778cfd2bf456fdbeb1cf4b9">new_element_ponto</a></div><div class="ttdeci">struct element_ponto * new_element_ponto(ponto p)</div><div class="ttdoc">Aloca dinamicamente um novo nó para uma lista de pontos.</div><div class="ttdef"><b>Definição</b> geometrylib.c:401</div></div>
+<div class="ttc" id="agroup__poligonos_html_gae8e690f8567265381b88877987ea0c73"><div class="ttname"><a href="group__poligonos.html#gae8e690f8567265381b88877987ea0c73">insert_last_ponto</a></div><div class="ttdeci">void insert_last_ponto(struct vetor_pontos *l, struct element_ponto *novo)</div><div class="ttdoc">Insere um nó no final de uma lista de pontos.</div><div class="ttdef"><b>Definição</b> geometrylib.c:414</div></div>
+<div class="ttc" id="agroup__pontos_html_ga823b5f09570ebcb3b3502b39fdff01d7"><div class="ttname"><a href="group__pontos.html#ga823b5f09570ebcb3b3502b39fdff01d7">distancia</a></div><div class="ttdeci">double distancia(ponto p1, ponto p2)</div><div class="ttdoc">Calcula a distância entre dois pontos.</div><div class="ttdef"><b>Definição</b> geometrylib.c:9</div></div>
+<div class="ttc" id="agroup__pontos_html_gaedbca440cddf8b5a60b8e3df258de546"><div class="ttname"><a href="group__pontos.html#gaedbca440cddf8b5a60b8e3df258de546">ponto_medio</a></div><div class="ttdeci">ponto ponto_medio(ponto p1, ponto p2)</div><div class="ttdoc">Calcula o ponto médio entre dois pontos.</div><div class="ttdef"><b>Definição</b> geometrylib.c:17</div></div>
+<div class="ttc" id="astructponto_html"><div class="ttname"><a href="structponto.html">ponto</a></div><div class="ttdoc">Ponto 2D em um plano cartesiano.</div><div class="ttdef"><b>Definição</b> geometrylib.h:55</div></div>
+<div class="ttc" id="astructponto_html_a43d7f1fa71e6a8dfc98df693bcbc557a"><div class="ttname"><a href="structponto.html#a43d7f1fa71e6a8dfc98df693bcbc557a">ponto::x</a></div><div class="ttdeci">double x</div><div class="ttdef"><b>Definição</b> geometrylib.h:56</div></div>
+<div class="ttc" id="astructponto_html_ab72f04ad0f7f1aaa61ba1d0977d72893"><div class="ttname"><a href="structponto.html#ab72f04ad0f7f1aaa61ba1d0977d72893">ponto::y</a></div><div class="ttdeci">double y</div><div class="ttdef"><b>Definição</b> geometrylib.h:57</div></div>
+<div class="ttc" id="astructvetor__pontos_html"><div class="ttname"><a href="structvetor__pontos.html">vetor_pontos</a></div><div class="ttdoc">Lista encadeada de pontos (vértices de um polígono, por exemplo).</div><div class="ttdef"><b>Definição</b> geometrylib.h:93</div></div>
+</div><!-- fragment --> <h2><a class="anchor" id="autotoc_md15"></a>
+Saída no Terminal</h2>
+<div class="fragment"><div class="line">=== LEVANTAMENTO TOPOGRAFICO DO TERRENO ===</div>
+<div class="line">Vertices mapeados: P = {(0.00, 0.00) (60.00, 0.00) (80.00, 40.00) (40.00, 70.00) (0.00, 50.00)}</div>
+<div class="line">Area total do lote: 4200.00 m2</div>
+<div class="line"> </div>
+<div class="line">=== PONTOS E MEDIDAS DE REFERENCIA ===</div>
+<div class="line">Comprimento da frente (AB): 60.00 m</div>
+<div class="line">Localizacao central do portao: (30.00, 0.00)</div>
+<div class="line">Diagonal principal (AC): 89.44 m</div>
+</div><!-- fragment --> </div></div><!-- PageDoc -->
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

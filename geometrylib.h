@@ -8,7 +8,7 @@
  * vetores dinâmicos (listas encadeadas) e polígonos convexos.
  *
  * @author Victor Gabriel
- * @version 0.1.3
+ * @version 1.0.0
  *
  * @par Como compilar
  * @code

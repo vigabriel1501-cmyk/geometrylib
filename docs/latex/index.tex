@@ -2,7 +2,9 @@
 \hypertarget{index}{}\label{index}\index{Geometrylib@{Geometrylib}}
 \label{index_md_README}%
 \Hypertarget{index_md_README}%
- Biblioteca criada comoo projeto final da diciplina de Programação avançada com o objetivo de implementação de funções de geometria.\hypertarget{index_autotoc_md1}{}\doxysection{\texorpdfstring{Como Compilar}{Como Compilar}}\label{index_autotoc_md1}
+ Biblioteca criada comoo projeto final da diciplina de Programação avançada com o objetivo de implementação de funções de geometria.
+
+{\bfseries{Documentação completa\+:}} \href{https://vigabriel1501-cmyk.github.io/geometrylib/}{\texttt{ https\+://vigabriel1501-\/cmyk.\+github.\+io/geometrylib/}}\hypertarget{index_autotoc_md1}{}\doxysection{\texorpdfstring{Como Compilar}{Como Compilar}}\label{index_autotoc_md1}
 inclua o cabeçalho \textquotesingle{}\doxylink{geometrylib_8h}{geometrylib.\+h}\textquotesingle{} no seu código e compile linkando a biblioteca \textquotesingle{}math.\+h\textquotesingle{} com o -\/lm.\hypertarget{index_autotoc_md2}{}\doxysubsection{\texorpdfstring{Disposição geral e Funções da biblioteca\+:}{Disposição geral e Funções da biblioteca:}}\label{index_autotoc_md2}
 \hypertarget{index_autotoc_md3}{}\doxysubsection{\texorpdfstring{Estruturas\+:}{Estruturas:}}\label{index_autotoc_md3}
 
@@ -56,5 +58,75 @@ inclua o cabeçalho \textquotesingle{}\doxylink{geometrylib_8h}{geometrylib.\+h}
 \item função insert\+\_\+last\+\_\+ponto\+: insere um ponto no final de uma lista de pontos
 \item função free\+\_\+vetor\+\_\+pontos\+: libera a memória ocupada por uma lista de pontos
 \item função print\+\_\+vetor\+\_\+pontos\+: imprime os pontos de uma lista
-\item função area\+\_\+poligono\+\_\+covexo\+: calcula a área de um polígono a partir de uma lista de pontos ordenados 
+\item função area\+\_\+poligono\+\_\+covexo\+: calcula a área de um polígono a partir de uma lista de pontos ordenados
 \end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{index_autotoc_md12}{}\doxysection{\texorpdfstring{Exemplo de Aplicação Real\+: Levantamento Topográfico de Terreno}{Exemplo de Aplicação Real: Levantamento Topográfico de Terreno}}\label{index_autotoc_md12}
+\hypertarget{index_autotoc_md13}{}\doxysubsection{\texorpdfstring{O Problema}{O Problema}}\label{index_autotoc_md13}
+Um engenheiro precisa fazer o levantamento inicial de um terreno rural de formato irregular (pentágono convexo) cujos vértices foram mapeados por coordenadas GPS em metros no plano cartesiano\+: \$\+A(0, 0)\$, \$\+B(60, 0)\$, \$\+C(80, 40)\$, \$\+D(40, 70)\$ e \$\+E(0, 50)\$.
+
+Para elaborar o projeto inicial do lote, ele precisa calcular\+:
+\begin{DoxyEnumerate}
+\item {\bfseries{A área total do terreno}} a partir dos vértices ordenados (usando a fórmula do cadarço);
+\item {\bfseries{Os pontos de referência e distâncias}} para instalar um portão no ponto médio da frente do lote (\$\+AB\$) e medir a diagonal principal (\$\+AC\$).
+\end{DoxyEnumerate}\hypertarget{index_autotoc_md14}{}\doxysubsection{\texorpdfstring{Solução com a $<$tt$>$geometrylib$<$/tt$>$}{Solução com a <tt>geometrylib</tt>}}\label{index_autotoc_md14}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{preprocessor}{\#include\ <stdio.h>}}
+\DoxyCodeLine{\textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{geometrylib_8h}{geometrylib.h}}"{}}}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keywordtype}{int}\ main(\textcolor{keywordtype}{void})}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ \ \ \textcolor{comment}{/*\ 1.\ Coordenadas\ dos\ vértices\ do\ terreno\ em\ metros\ (ordem\ anti-\/horária)\ */}}
+\DoxyCodeLine{\ \ \ \ \mbox{\hyperlink{structponto}{ponto}}\ A\ =\ \{0.0,\ 0.0\};}
+\DoxyCodeLine{\ \ \ \ \mbox{\hyperlink{structponto}{ponto}}\ B\ =\ \{60.0,\ 0.0\};}
+\DoxyCodeLine{\ \ \ \ \mbox{\hyperlink{structponto}{ponto}}\ C\ =\ \{80.0,\ 40.0\};}
+\DoxyCodeLine{\ \ \ \ \mbox{\hyperlink{structponto}{ponto}}\ D\ =\ \{40.0,\ 70.0\};}
+\DoxyCodeLine{\ \ \ \ \mbox{\hyperlink{structponto}{ponto}}\ E\ =\ \{0.0,\ 50.0\};}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structvetor__pontos}{vetor\_pontos}}\ terreno\ =\ \{NULL,\ 0\};}
+\DoxyCodeLine{\ \ \ \ \mbox{\hyperlink{group__poligonos_gae8e690f8567265381b88877987ea0c73}{insert\_last\_ponto}}(\&terreno,\ \mbox{\hyperlink{group__poligonos_gae80a3d61f778cfd2bf456fdbeb1cf4b9}{new\_element\_ponto}}(A));}
+\DoxyCodeLine{\ \ \ \ \mbox{\hyperlink{group__poligonos_gae8e690f8567265381b88877987ea0c73}{insert\_last\_ponto}}(\&terreno,\ \mbox{\hyperlink{group__poligonos_gae80a3d61f778cfd2bf456fdbeb1cf4b9}{new\_element\_ponto}}(B));}
+\DoxyCodeLine{\ \ \ \ \mbox{\hyperlink{group__poligonos_gae8e690f8567265381b88877987ea0c73}{insert\_last\_ponto}}(\&terreno,\ \mbox{\hyperlink{group__poligonos_gae80a3d61f778cfd2bf456fdbeb1cf4b9}{new\_element\_ponto}}(C));}
+\DoxyCodeLine{\ \ \ \ \mbox{\hyperlink{group__poligonos_gae8e690f8567265381b88877987ea0c73}{insert\_last\_ponto}}(\&terreno,\ \mbox{\hyperlink{group__poligonos_gae80a3d61f778cfd2bf456fdbeb1cf4b9}{new\_element\_ponto}}(D));}
+\DoxyCodeLine{\ \ \ \ \mbox{\hyperlink{group__poligonos_gae8e690f8567265381b88877987ea0c73}{insert\_last\_ponto}}(\&terreno,\ \mbox{\hyperlink{group__poligonos_gae80a3d61f778cfd2bf456fdbeb1cf4b9}{new\_element\_ponto}}(E));}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ printf(\textcolor{stringliteral}{"{}===\ LEVANTAMENTO\ TOPOGRAFICO\ DO\ TERRENO\ ===\(\backslash\)n"{}});}
+\DoxyCodeLine{\ \ \ \ printf(\textcolor{stringliteral}{"{}Vertices\ mapeados:\ "{}});}
+\DoxyCodeLine{\ \ \ \ \mbox{\hyperlink{group__poligonos_ga6fc77311103ea615b007974ae6e3fdba}{print\_vetor\_pontos}}(\&terreno);}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ area\_total\ =\ \mbox{\hyperlink{group__poligonos_ga7a0f9ca54f6077ef10abdba0b61fa7ee}{area\_poligono\_covexo}}(\&terreno);}
+\DoxyCodeLine{\ \ \ \ printf(\textcolor{stringliteral}{"{}Area\ total\ do\ lote:\ \%.2lf\ m2\(\backslash\)n\(\backslash\)n"{}},\ area\_total);}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \textcolor{comment}{/*\ 2.\ Pontos\ de\ referência\ */}}
+\DoxyCodeLine{\ \ \ \ \mbox{\hyperlink{structponto}{ponto}}\ portao\ =\ \mbox{\hyperlink{group__pontos_gaedbca440cddf8b5a60b8e3df258de546}{ponto\_medio}}(A,\ B);}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ frente\ =\ \mbox{\hyperlink{group__pontos_ga823b5f09570ebcb3b3502b39fdff01d7}{distancia}}(A,\ B);}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ diagonal\ =\ \mbox{\hyperlink{group__pontos_ga823b5f09570ebcb3b3502b39fdff01d7}{distancia}}(A,\ C);}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ printf(\textcolor{stringliteral}{"{}===\ PONTOS\ E\ MEDIDAS\ DE\ REFERENCIA\ ===\(\backslash\)n"{}});}
+\DoxyCodeLine{\ \ \ \ printf(\textcolor{stringliteral}{"{}Comprimento\ da\ frente\ (AB):\ \%.2lf\ m\(\backslash\)n"{}},\ frente);}
+\DoxyCodeLine{\ \ \ \ printf(\textcolor{stringliteral}{"{}Localizacao\ central\ do\ portao:\ (\%.2lf,\ \%.2lf)\(\backslash\)n"{}},\ portao.\mbox{\hyperlink{structponto_a43d7f1fa71e6a8dfc98df693bcbc557a}{x}},\ portao.\mbox{\hyperlink{structponto_ab72f04ad0f7f1aaa61ba1d0977d72893}{y}});}
+\DoxyCodeLine{\ \ \ \ printf(\textcolor{stringliteral}{"{}Diagonal\ principal\ (AC):\ \%.2lf\ m\(\backslash\)n"{}},\ diagonal);}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \textcolor{comment}{/*\ Liberação\ da\ memória\ alocada\ */}}
+\DoxyCodeLine{\ \ \ \ \mbox{\hyperlink{group__poligonos_gaa9b26593feaee07b9849479199e3ee06}{free\_vetor\_pontos}}(\&terreno);}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{return}\ 0;}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+ \hypertarget{index_autotoc_md15}{}\doxysubsection{\texorpdfstring{Saída no Terminal}{Saída no Terminal}}\label{index_autotoc_md15}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{===\ LEVANTAMENTO\ TOPOGRAFICO\ DO\ TERRENO\ ===}
+\DoxyCodeLine{Vertices\ mapeados:\ P\ =\ \{(0.00,\ 0.00)\ (60.00,\ 0.00)\ (80.00,\ 40.00)\ (40.00,\ 70.00)\ (0.00,\ 50.00)\}}
+\DoxyCodeLine{Area\ total\ do\ lote:\ 4200.00\ m2}
+\DoxyCodeLine{}
+\DoxyCodeLine{===\ PONTOS\ E\ MEDIDAS\ DE\ REFERENCIA\ ===}
+\DoxyCodeLine{Comprimento\ da\ frente\ (AB):\ 60.00\ m}
+\DoxyCodeLine{Localizacao\ central\ do\ portao:\ (30.00,\ 0.00)}
+\DoxyCodeLine{Diagonal\ principal\ (AC):\ 89.44\ m}
+
+\end{DoxyCode}
+ 
