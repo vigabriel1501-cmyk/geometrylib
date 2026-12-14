@@ -60,11 +60,11 @@ inclua o cabeçalho 'geometrylib.h' no seu código e compile linkando a bibliote
 ## Exemplo de Aplicação Real: Levantamento Topográfico de Terreno
 
 ### O Problema
-Um engenheiro precisa fazer o levantamento inicial de um terreno rural de formato irregular (pentágono convexo) cujos vértices foram mapeados por coordenadas GPS em metros no plano cartesiano: $A(0, 0)$, $B(60, 0)$, $C(80, 40)$, $D(40, 70)$ e $E(0, 50)$.
+Um engenheiro precisa fazer o levantamento inicial de um terreno rural de formato irregular (pentágono convexo) cujos vértices foram mapeados por coordenadas GPS em metros no plano cartesiano: A(0, 0), B(60, 0), C(80, 40), D(40, 70) e E(0, 50).
 
 Para elaborar o projeto inicial do lote, ele precisa calcular:
 1. **A área total do terreno** a partir dos vértices ordenados (usando a fórmula do cadarço);
-2. **Os pontos de referência e distâncias** para instalar um portão no ponto médio da frente do lote ($AB$) e medir a diagonal principal ($AC$).
+2. **Os pontos de referência e distâncias** para instalar um portão no ponto médio da frente do lote (AB) e medir a diagonal principal (AC).
 
 ### Solução com a `geometrylib`
 
