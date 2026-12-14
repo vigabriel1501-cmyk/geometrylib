@@ -66,7 +66,7 @@ Para elaborar o projeto inicial do lote, ele precisa calcular:
 1. **A área total do terreno** a partir dos vértices ordenados (usando a fórmula do cadarço);
 2. **Os pontos de referência e distâncias** para instalar um portão no ponto médio da frente do lote (AB) e medir a diagonal principal (AC).
 
-### Solução com a `geometrylib`
+### Solução com a geometrylib
 
 ```c
 #include <stdio.h>
